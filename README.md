@@ -141,7 +141,9 @@ Gracias al trabajo de **ChrisXolt**, se ha implementado un **nuevo font personal
 
 Nuestra traducción ha sido **incluida en el catálogo oficial de la [Biblioteca de Traducciones](https://bibliotecadetraducciones.com/juego/switch/cave-story/)**, una de las bases de datos más importantes de parches de traducción al español para juegos de Nintendo Switch y otras plataformas.
 
-<p align="center">
+<p align="left">
+  <img width="125" height="125" alt="BDT" src="https://github.com/user-attachments/assets/771d9d47-145d-413a-bd7d-fa2bffb2f075" />
+  </p>
   <a href="https://bibliotecadetraducciones.com/juego/switch/cave-story/">
     <img src="https://img.shields.io/badge/Ver_Ficha_en_Biblioteca_de_Traducciones-Cave_Story+_Switch-blue?style=for-the-badge&logo=bookstack&logoColor=white" alt="Biblioteca de Traducciones - Cave Story+ Switch">
   </a>
