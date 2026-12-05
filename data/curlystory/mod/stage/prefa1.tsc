@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0030<FAI0000<END
 #0091
@@ -21,25 +20,26 @@
 
 #0200
 <KEY<MSG
-It's Professor Booster's memo.<NOD
-Do you want to read it?<YNJ0000<CLR<TUR
-Further investigation of the island
-is feasible if a device to aid with
-airborne mobility is available.<NOD<CLR
-For this, I will begin development of
-the Booster rocket.<NOD<CLR
-Development of this aerial device will
-have multiple phases, with two
-Booster versions: v0.8 and v2.0.<NOD<CLR
-The plan is to make v0.8 to be
-equipped and permit some form of
-aerial propulsion.<NOD<CLR
-And as long as I survive,
-v2.0 will also be completed.<NOD
-It being even more indispensable.<NOD<CLO
+Es una nota del Profesor
+Booster.<NOD
+¿Quieres leerla?<YNJ0000<CLR<TUR
+Seguir investigando la isla
+es factible si se dispone de
+un dispositivo que ayude a
+la movilidad aérea.<NOD<CLR
+Para ello, comenzaré el
+desarrollo del cohete
+=Booster=.<NOD<CLR
+El desarrollo de este
+dispositivo aéreo tendrá
+varias fases, con dos
+versiones: =v0.8= y =v2.0=.<NOD<CLR
+El plan es fabricar la =v0.8=
+para equiparla y permitir
+cierta forma de propulsión
+aérea.<NOD<CLR
+Y mientras siga con vida,
+también completaré la =v2.0=.<NOD
+Siendo aún más indispensable.<NOD<CLO
 <FLJ0161:0000<WAI0050<MS2
-    As long as I don't die...<WAI0050<NOD<END
-
-
-
-
+    Mientras no me muera...<WAI0050<NOD<END

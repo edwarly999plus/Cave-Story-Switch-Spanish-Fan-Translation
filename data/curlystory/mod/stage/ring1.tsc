@@ -53,19 +53,19 @@
 
 #0400
 <KEY<FON0400:0016<ANP0400:1000:0005<MSG
-Ahhh!<NOD<CLO
+¡Ahhh!<NOD<CLO
 <ANP0400:1010:0005<WAI0100
 <FLJ1020:0401
 <MSG<FAC0126
 Ughhh...<FAC0026<NOD<CLO<FAC0000<EVE0402
 #0401
 <MSG<FAC0126
-You...<FAC0026<NOD<CLO<FAC0000<EVE0402
+Tú...<FAC0026<NOD<CLO<FAC0000<EVE0402
 #0402
 <CNP0400:0082:0005<WAI0010
 <ANP0400:0020:0005<WAI0150<CMU0015
 <FOM0016<MSG
-Defeated Misery!<WAI0140<NOD<CLO
+¡Derrotaste a Misery!<WAI0140<NOD<CLO
 <FON0410:0016<WAI0050
 <CMP0002:0001:0021<SOU0012<WAI0020
 <CMP0003:0003:0021<SOU0012<WAI0020
@@ -87,21 +87,23 @@ Defeated Misery!<WAI0140<NOD<CLO
 <CMP0000:0010:0021
 <CMP0000:0011:0021
 <MSG<FAC0116
-It's you again!<FAC0016<NOD<CLO<FAC0000
+¡Eres tú otra vez!<FAC0016<NOD<CLO<FAC0000
 <ANP0400:0020:0000<WAI0060
 <MSG<FAC0115
-You really are obnoxious.<FAC0015<NOD<CLR<FAC0115
-To destroy the core...
-Is that why you're here?<FAC0015<NOD<CLR<FAC0115
-Before I thought you were
-just a reckless dumb robot,
-but I underestimated you.<FAC0015<NOD<CLR
+Realmente eres molesta.<FAC0015<NOD<CLR<FAC0115
+Destruir el núcleo...
+¿Es por eso que estás aquí?<FAC0015<NOD<CLR<FAC0115
+Antes pensaba que solo eras
+una robot tonta e
+imprudente, pero te
+subestimé.<FAC0015<NOD<CLR
 .....<NOD<CLR<FAC0115
-You should know, I have no
-regrets about this island.<FAC0015<NOD<CLR<FAC0115
-It is my fate to obey the one
-who wears the crown.<FAC0015<NOD<CLR
-<FAC0116Prepare yourself!!<FAC0016<NOD<CLR
+Debes saber que no me
+arrepiento de nada en
+esta isla.<FAC0015<NOD<CLR<FAC0115
+Es mi destino obedecer a
+quien lleva la corona.<FAC0015<NOD<CLR
+<FAC0116¡¡Prepárate!!<FAC0016<NOD<CLR
 <BSL0400
 <ANP0400:0100:0000<CMU0007<END
 
@@ -110,12 +112,12 @@ who wears the crown.<FAC0015<NOD<CLR
 <CMP0000:0010:0021
 <CMP0000:0011:0021
 <MSG<FAC0116
-Ha ha!<FAC0016<NOD<CLR<FAC0116
-You look hilarious!<FAC0016<NOD<CLO<FAC0000
+¡Ja ja!<FAC0016<NOD<CLR<FAC0116
+¡Te ves ridícula!<FAC0016<NOD<CLO<FAC0000
 <ANP0400:0020:0000<WAI0060
 <MSG<FAC0115
-Whatever,<FAC0015<NOD<FAC0115
-I was getting bored.<FAC0015<NOD<CLR<FAC0116
-Fight me!<FAC0016<NOD<CLR
+Como sea,<FAC0015<NOD<FAC0115
+me estaba aburriendo.<FAC0015<NOD<CLR<FAC0116
+¡Pelea conmigo!<FAC0016<NOD<CLR
 <BSL0400
 <ANP0400:0100:0000<CMU0007<END

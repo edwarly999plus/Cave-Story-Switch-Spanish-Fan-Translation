@@ -1,4 +1,3 @@
-
 #0090
 <MNA<FAI0000<END
 #0091
@@ -23,16 +22,17 @@
 <FON0240:0016
 <WAI0160
 <MSG
-<CMU0010Kazuma catches you!<WAI0160<CLR<FAC1110
-Wow...<FAC1010<NOD<CLR<FAC1110
-I didn't think you were
-really going to do it.<FAC1010<NOD<CLR<FAC1110
-You destroyed the core!<FAC1010<NOD<CLR<FAC1110
-We probably won't be seeing
-the Doctor a second or third
-time thanks to you.<FAC1010<NOD<FAC1110
-Peace remains.<FAC1010<NOD<CLR<FAC1110
-Let's go home.<FAC1010<NOD<CLO
+<CMU0010¡Kazuma te atrapa!<WAI0160<CLR<FAC1110
+Vaya...<FAC1010<NOD<CLR<FAC1110
+No pensé que realmente
+fueras a hacerlo.<FAC1010<NOD<CLR<FAC1110
+¡Destruiste el núcleo!<FAC1010<NOD<CLR<FAC1110
+Probablemente ya no
+veremos al Doctor una
+segunda o tercera vez
+gracias a ti.<FAC1010<NOD<FAC1110
+La paz continúa.<FAC1010<NOD<CLR<FAC1110
+Vamos a casa.<FAC1010<NOD<CLO
 <KEY<FAO0004<HMC<TRA0000:0100:0004:0015
 
 #0120
@@ -42,71 +42,73 @@ Let's go home.<FAC1010<NOD<CLO
 <DNP0220<WAI0200
 <FAI0001
 <MSG<FAC0105<FL+2000<FL+1460
-Close!<FAC0005<NOD<CLR<FAC0105
-Such a narrow escape.<FAC0005<NOD<CLR<FAC1119
-I thought I was scrap
-metal this time.<FAC1019<NOD<FAC1119
-Looks like we owe you yet
-another one.<FAC1019<NOD<CLO<FAC0000<WAI0050
+¡Cerca!<FAC0005<NOD<CLR<FAC0105
+Qué escape tan ajustado.<FAC0005<NOD<CLR<FAC1119
+Pensé que esta vez sería
+chatarra.<FAC1019<NOD<FAC1119
+Parece que te debemos
+otra más.<FAC1019<NOD<CLO<FAC0000<WAI0050
 <MSG<FAC0105
-There's no need for that.<FAC0005<NOD<FAC0105
-I did what Misery asked.<FAC0005<NOD<CLR<FAC1125
-Misery? 
-As in that witch?<FAC1025<NOD<CLR
-<FAC0105Yep!<FAC0005<NOD<CLR<FAC1125
-Doesn't she hate us?<FAC1025<NOD<FAC1125
-Wait, don't YOU hate us?<FAC1025<NOD<CLR<FAC0105
-You two defeated Ballos.<FAC0005<NOD<CLR<FAC0105
-Our curse was lifted thanks
-to you.<FAC0005<NOD<FAC0105
-Misery and I no longer have to
-listen to orders from anyone.<FAC0005<NOD<CLR<FAC1119
-I thought you were a bad guy,
-but it was just because of
-the Demon Crown?<FAC1019<NOD<CLR<FAC0105
-We asked for it...<FAC0005<NOD<FAC0105
-You have to remember,
-it was Misery who had Ballos
-make the crown.<FAC0005<NOD<CLR<FAC1125
-Eh?
-Really?<FAC1025<NOD<FAC1125
-I didn't know that.<FAC1025<NOD<CLR<FAC0105
-Yep!<FAC0005<NOD<CLO<FAC0000
+No hace falta.<FAC0005<NOD<FAC0105
+Hice lo que Misery pidió.<FAC0005<NOD<CLR<FAC1125
+¿Misery?
+¿Te refieres a esa bruja?<FAC1025<NOD<CLR
+<FAC0105¡Sí!<FAC0005<NOD<CLR<FAC1125
+¿No nos odia?<FAC1025<NOD<FAC1125
+Espera, ¿¡no nos odias TÚ!?<FAC1025<NOD<CLR<FAC0105
+Ustedes dos derrotaron a
+Ballos.<FAC0005<NOD<CLR<FAC0105
+Nuestra maldición se rompió
+gracias a ustedes.<FAC0005<NOD<FAC0105
+Misery y yo ya no tenemos
+que escuchar órdenes de
+nadie.<FAC0005<NOD<CLR<FAC1119
+Pensé que eras un malo,
+¿pero solo era por la Corona
+Demoníaca?<FAC1019<NOD<CLR<FAC0105
+Lo pedimos...<FAC0005<NOD<FAC0105
+Debes recordar que fue
+Misery quien hizo que Ballos
+creara la corona.<FAC0005<NOD<CLR<FAC1125
+¿Eh?
+¿En serio?<FAC1025<NOD<FAC1125
+No lo sabía.<FAC1025<NOD<CLR<FAC0105
+¡Sí!<FAC0005<NOD<CLO<FAC0000
 <WAI0150
 <MSG<FAC0105
-And now...<FAC0005<NOD<CLR
-<FAC1125Now?<FAC1025<NOD<CLR<FAC0105
-What are you gonna do now?<FAC0005<NOD<FAC0105
-I can take you anywhere!<FAC0005<NOD<CLR<FAC1119
-Well, since you asked...<FAC1019<NOD<CLR<FAC1119
-Our mission's complete so...
-I want to live somewhere
-calm with a nice view.<FAC1019<NOD<CLO<FAC0000
+Y ahora...<FAC0005<NOD<CLR
+<FAC1125¿Ahora?<FAC1025<NOD<CLR<FAC0105
+¿Qué vas a hacer ahora?<FAC0005<NOD<FAC0105
+¡Puedo llevarte a donde
+quieras!<FAC0005<NOD<CLR<FAC1119
+Bueno, ya que preguntas...<FAC1019<NOD<CLR<FAC1119
+Nuestra misión terminó, así
+que... quiero vivir en un
+lugar tranquilo con buena
+vista.<FAC1019<NOD<CLO<FAC0000
 <WAI0100<MSG<FAC0105
-Pardon me, but... um...<FAC0005<NOD<CLR
-<FAC1125Yes?<FAC1025<NOD<CLR<FAC0105
-...Can I go with?<FAC0005<NOD<CLR
-<FAC1119Sure!<FAC1019<NOD<FAC1119
-All three of us, we can live
-together for sure!<FAC1019<NOD<CLR
-<FAC0114Really?!?<FAC0014<NOD<CLR<FAC1119
-You can even pick the spot
-where we all live!<FAC1019<NOD<FAC1119
-But take us someplace nice.<FAC1019<NOD<CLR
-<FAC0114Gotcha!<FAC0014<NOD<CLR<FAC0114
-All right,
+Perdona, pero... um...<FAC0005<NOD<CLR
+<FAC1125¿Sí?<FAC1025<NOD<CLR<FAC0105
+...¿Puedo ir con ustedes?<FAC0005<NOD<CLR
+<FAC1119¡Claro!<FAC1019<NOD<FAC1119
+¡Los tres juntos podemos
+vivir sin duda!<FAC1019<NOD<CLR
+<FAC0114¿¡En serio!?<FAC0014<NOD<CLR<FAC1119
+¡Incluso puedes elegir el
+lugar donde viviremos!<FAC1019<NOD<FAC1119
+Pero llévanos a un buen
+sitio.<FAC1019<NOD<CLR
+<FAC0114¡Entendido!<FAC0014<NOD<CLR<FAC0114
+Muy bien,
 <ANP0230:0020:0002h<WAI0010a<WAI0010n<WAI0010g<WAI0010 <WAI0010o<WAI0010n<WAI0010 <WAI0010t<WAI0010i<WAI0010g<WAI0010h<WAI0010t<WAI0010!!<FAC0014<NOD<CLO<FAC0000
 <KEY<FAO0004<HMC<ITJ0032:0121<TRA0000:0100:0004:0015
 
 #0121
 <KEY<WAI0100<MSG<GIT1032
-Aren't we forgetting something?<NOD<TRA0000:0100:0004:0015
+¿No estamos olvidando algo?<NOD<TRA0000:0100:0004:0015
 
 #0200
 #0210
 #0220
 #0230
 #0240
-
-
-

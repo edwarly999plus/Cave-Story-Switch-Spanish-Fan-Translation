@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0008<FAI0000<END
 #0091
@@ -30,89 +29,92 @@
 <PRI<SOU0011<DNP0100<FAO0004<TRA0006:0094:0171:0017
 #0101
 <PRI<MSG
-It won't open!<NOD<END
+¡No abre!<NOD<END
 
 #0200
 <FLJ0481:0202
 <KEY<MSG
-Fan Power Supply Offline.<NOD
-Malco Power Supply Offline.<NOD<CLR
-Turn Power On?<YNJ0000<CLR<2MV0001
-<SOU0043<FL+0481<CNP0201:0102:0000Power is On.<NOD<CLO
+Fuente de energía del
+ventilador desconectada.<NOD
+Fuente de energía de Malco
+desconectada.<NOD<CLR
+¿Encender la energía?<YNJ0000<CLR<2MV0001
+<SOU0043<FL+0481<CNP0201:0102:0000Energía encendida.<NOD<CLO
 <KEY<CMU0000<ANP0300:0010:0000<WAI0020<MYD0002<WAI0450
 <CMU0004<MSG
-INTRUDER SIGHTED!<NOD
-TERMINATE IMMEDIATELY!<NOD<CLO<WAI0050
+¡INTRUSO DETECTADO!<NOD
+¡ELIMINAR DE INMEDIATO!<NOD<CLO<WAI0050
 <MSG
-Oh Yeaaah!!<NOD<CLO
+¡Oh, sííí!<NOD<CLO
 <CNP0203:0009:0000<WAI0050
 <CMU0000<ANP0300:0021:0000<WAI0080<CMU0011
 <CNP0203:0012:0000
 <MSG<FAC0105
-Did you know that the
-Mimiga I found wasn't
-Sue?<FAC0005<YNJ0204<CLR<FAC1119
-Yeah, sure did!<FAC1019<NOD<EVE0204
+¿Sabías que el Mimiga que
+encontré no era Sue?<FAC0005<YNJ0204<CLR<FAC1119
+¡Sí, claro que sí!<FAC1019<NOD<EVE0204
 
 #0201
 #0202
 <PRI<MSG
-Power Supply operation: Normal.<NOD<END
+Operación de la fuente de
+energía: Normal.<NOD<END
 #0203
 <KEY<CNP0203:0012:0000<ANP0203:0020:0004<WAI0140
 <PRI<MSG<FAC0105
-What are you!?!<FAC0005<NOD<FAC0000<KEY<CLO
+¡¿Qué eres?!<FAC0005<NOD<CLR<FAC0000<KEY<CLO
 <WAI0100<CMU0015
 <MSG
-Defeated Balrog!<WAI0140<NOD
+¡Derrotaste a Balrog!<WAI0140<NOD<CLR<CLO
 <CMU0008<FL-0480<FL+0482<END
 
 #0204
 <KEY<MSG<FAC0105
-Yep, she wasn't Sue!!<FAC0005<NOD<CLR<FAC0105
-Because of that, the Doctor
-was extremely upset.<FAC0005<NOD<FAC0105
-Misery received quite the
-beat down.<FAC0005<NOD
-<FAC0014<ANP0203:0030:0000Pity, since she's just a girl.<NOD<CLR<FAC0105
-Well, the master can't be
-disobeyed so...<FAC0005<NOD<FAC0105
-That's our fate.<FAC0005<NOD<CLR<FAC0105
-This time I'm here to break
-you for real.<FAC0005<NOD<FAC0105
-Better prepare yourself!<FAC0005<NOD<CLO
+¡Sí, no era Sue!<FAC0005<NOD<CLR<FAC0105
+Por eso, el Doctor se
+enfadó muchísimo.<FAC0005<NOD<FAC0105
+Misery recibió una buena
+paliza.<FAC0005<NOD
+<FAC0014<ANP0203:0030:0000Lástima, siendo una chica.<NOD<CLR<FAC0105
+Bueno, al amo no se le
+desobedece, así que...<FAC0005<NOD<FAC0105
+Ese es nuestro destino.<FAC0005<NOD<CLR<FAC0105
+Esta vez he venido a
+romperte de verdad.<FAC0005<NOD<FAC0105
+¡Mejor prepárate!<FAC0005<NOD<CLO
 <CMU0004<CNP0203:0036:0000<BSL0203<FL+0480<END
 
 #0250
 <KEY<MSG<TUR
-Booting up...<NOD<END
+Iniciando...<NOD<END
 
 #0300
 <FLJ0483:0303
 <FLJ0481:0301
 <KEY<MSG
-It's a robot...<NOD
-Looks like it's not powered-on.<NOD<END
+Es un robot...<NOD
+Parece que no está encendido.<NOD<END
 #0301
 <PRI<MSG
 .....<NOD<CLR
-The head's been crushed in.<NOD<FLJ0482:0302<NOD<END
+La cabeza está aplastada.<NOD<FLJ0482:0302<NOD<END
 #0302
 <KEY<MSG
-Its body is jammed into the floor.<NOD<CLR
-Do you want to pull its body out?<YNJ0000<CLO<WAI0050
+Su cuerpo está atascado en
+el suelo.<NOD<CLR
+¿Quieres sacar su cuerpo?<YNJ0000<CLO<WAI0050
 <CNP0300:0109:0004
 <ANP0300:0010:0004
 <MYB0300<WAI0050<MYD0300<FL+0483<FL+0485
 <MSG
-Th--<NODThank you...<NOD<CLR
-You are a nice lady.<NOD
-And on top of that so strong!<NOD<CLR
-Thank you for saving me!<NOD<CLR
-I would like to do something for you to
-express my gratitude!<NOD<CLR
-But, with that said, I am only capable
-of making bombs...<NOD<FLJ0216:0304<END
+Gr--<NODGracias...<NOD<CLR
+Eres una dama muy amable.<NOD
+¡Y además muy fuerte!<NOD<CLR
+¡Gracias por salvarme!<NOD<CLR
+¡Me gustaría hacer algo por ti
+para expresar mi gratitud!<NOD<CLR
+Pero, dicho esto, solo soy
+capaz de fabricar bombas...<NOD<FLJ0216:0304<END
 
 #0303
 <FLJ0830:0315
@@ -121,29 +123,35 @@ of making bombs...<NOD<FLJ0216:0304<END
 <ITJ0011:0310
 <FLJ0484:0305
 <KEY<MSG
-I would like to do something to
-express my gratitude!<NOD<CLR
-But, with that said,
-I am only capable of making bombs...<NOD<FLJ0216:0304<END
+¡Me gustaría hacer algo para
+expresar mi gratitud!<NOD<CLR
+Pero, dicho esto,
+solo soy capaz de fabricar
+bombas...<NOD<FLJ0216:0304<END
 #0304
 <FAC1119
-Oh, that's great!
-Would you blow open some
-rusty door for me then?<FAC1019<NOD<CLR<FAC0000
-Why do you need it opened?<NOD<CLR<FAC1120
-Well, some guy is stuck inside.<FAC1020<NOD<CLR<FAC0000
-Someone is trapped inside?!<NOD<CLR
-You definitely are a nice lady!<NOD<CLR
-I understand!<NOD
-Let us make a bomb then!<NOD
-We will demolish that door!<NOD<FL+0484<EVE0305
+¡Oh, eso es genial!
+¿Podrías volar alguna puerta
+oxidada para mí?<FAC1019<NOD<CLR<FAC0000
+¿Por qué necesitas abrirla?<NOD<CLR<FAC1120
+Bueno, hay un tipo atrapado
+dentro.<FAC1020<NOD<CLR<FAC0000
+¡¿Hay alguien atrapado
+dentro?!<NOD<CLR
+¡Definitivamente eres una
+dama muy amable!<NOD<CLR
+¡Entiendo!<NOD
+¡Hagamos una bomba entonces!<NOD
+¡Demoleremos esa puerta!<NOD<FL+0484<EVE0305
 #0305
 <KEY<MSG
-Please locate the following materials 
-for the bomb:<NOD
-Charcoal,<NOD Jellyfish Juice<NOD and Gum Base.<NOD<CLR
-Let us make the bomb once all the 
-materials have been amassed!<NOD<END
+Por favor, localiza los
+siguientes materiales para
+la bomba:<NOD
+=Carbón=,<NOD =Jugo de Medusa=<NOD y =Goma Base=.<NOD<CLR
+¡Hagamos la bomba una vez
+reunidos todos los
+materiales!<NOD<END
 
 #0310
 <ITJ0008:0311<EVE0305
@@ -152,34 +160,38 @@ materials have been amassed!<NOD<END
 #0312
 <KEY<FL+0486<IT-0008<IT-0011<IT-0012
 <MSG
-Have you gathered all the materials?<NOD<CLR<GIT1012
-Oh, it's some Charcoal!<NOD
-<GIT1008And Jellyfish Juice!<NOD
-<GIT1011The Gum Base, too!<NOD<CLR
-I will commence making the bomb 
-immediately!<NOD<GIT0000<CLO
+¿Has reunido todos los
+materiales?<NOD<CLR<GIT1012
+¡Oh, es un poco de =Carbón=!<NOD
+<GIT1008¡Y =Jugo de Medusa=!<NOD
+<GIT1011¡La =Goma Base= también!<NOD<CLR
+¡Comenzaré a fabricar la
+bomba de inmediato!<NOD<CLR<GIT0000<CLO
 <FAO0001<WAI0100<FAI0001
 <MSG
-It is complete!<NOD<GIT1013<IT+0013<FL+0221<CLR
-<CMU0010Obtained the Bomb.<WAI0160<NOD<RMU<CLR
-Now, go and blow up that door!<NOD<END
+¡Está completa!<NOD<GIT1013<IT+0013<FL+0221<CLR
+<CMU0010Obtuviste la =Bomba=.<WAI0160<NOD<RMU<CLR
+¡Ahora, ve y vuela esa
+puerta!<NOD<END
 
 #0313
 <KEY<MSG
-Now, hurry and destroy that door!<NOD<END
+¡Ahora, date prisa y
+destruye esa puerta!<NOD<END
 #0314
 <KEY<MSG
-Please come and visit again...<NOD
-...Even if I can't serve you any tea.<NOD<END
+Por favor, vuelve a visitarme...<NOD
+...Aunque no pueda servirte té.<NOD<END
 
 #0315
 <KEY<MSG
-Long time no see!<NOD<CLR
-I am very happy you decided to come
-and visit me.<NOD
-I get lonely here all by myself.<NOD
-... I have been thinking of booting up
-a spare robot and throwing a party.<NOD<CLR
+¡Cuánto tiempo sin verte!<NOD<CLR
+Estoy muy feliz de que hayas
+decidido venir a visitarme.<NOD
+Me siento solo aquí solo.<NOD
+...He estado pensando en
+encender un robot de repuesto
+y organizar una fiesta.<NOD<CLR
 .....<NOD<CLR
-I apologize that I do not have any
-tea to serve you.<NOD<END
+Lamento no tener té para
+servirte.<NOD<END

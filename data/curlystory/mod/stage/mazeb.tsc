@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0008<FAI0000<END
 #0091
@@ -26,19 +25,21 @@
 <KEY<SOU0011<ANP0110:0000:0002<FAO0002<MYD0002<TRA0044:0092:0005:0013
 
 <KEY<MSG
-Good work!
-This is it for now.
+¡Buen trabajo!
+Esto es todo por ahora.
   2003/09/27 Studio Pixel<NOD<END
 
 #0200
 <KEY<FLJ0744:0201<MS3
-The Power Supply is broken.<NOD<CLR
-An electrician with a certain amount of
-know-how could probably fix it.
-Maybe...<NOD<END
+La fuente de energía está
+rota.<NOD<CLR
+Un electricista con ciertos
+conocimientos podría
+arreglarla. Quizás...<NOD<END
 #0201
 <KEY<MSG
-Teleport to Arthur's house?<YNJ0000<CLO
+¿Teletransportarte a la casa
+de Arthur?<YNJ0000<CLO
 <CNP0300:0111:0002<HMC<WAI0060<ANP0200:0001:0000
 <WAI0100<FAO0004<TRA0001:0099:0008:0008
 
@@ -56,82 +57,88 @@ Teleport to Arthur's house?<YNJ0000<CLO
 <KEY<ITJ0030:0503<FLJ0741:0502
 <MSG
 Uhh...<NOD<CLR<FAC0117
-Oh, Curly!<FAC0017<NOD<FAC0117
-Why are you here?!<FAC0017<NOD<CLR<FAC0117
+¡Oh, Curly!<FAC0017<NOD<FAC0117
+¡¿Por qué estás aquí?!<FAC0017<NOD<CLR<FAC0117
 .....<FAC0017<NOD<CLR<FAC0117
-I see...
-Misery sent you down
-here, too...<FAC0017<NOD<CLR<FAC0117
-Heh...<FAC0017<NOD<CLR<FAC0117
-This might be good luck 
-arising from misfortune.<FAC0017<NOD<CLR<FAC0117
-The thing is...<FAC0017<NOD<FAC0117
-This island  floats in the sky
-because of some kind of
-life force.<FAC0017<NOD<FAC0117
-I recently uncovered the
-location of that life force.<FAC0017<NOD<CLR<FAC0117
-Somewhere in this labyrinth...
-lies that life force.<FAC0017<NOD<CLR<FAC0117
-If it can be destroyed,
-then the functions of the
-island might just cease.<FAC0017<NOD<CLR<FAC0117
-Heh...<FAC0017<NOD<CLR<FAC0117
-Right about now I think the
-Doctor should surely be
-in a huge panic...<FAC0017<NOD<FAC0117
-You were sent into the heart
-of this island!<FAC0017<NOD<CLR
+Ya veo...
+Misery también te envió
+aquí abajo...<FAC0017<NOD<CLR<FAC0117
+Je...<FAC0017<NOD<CLR<FAC0117
+Esto podría ser buena suerte
+surgida de la desgracia.<FAC0017<NOD<CLR<FAC0117
+La cosa es...<FAC0017<NOD<FAC0117
+Esta isla flota en el cielo
+debido a algún tipo de
+fuerza vital.<FAC0017<NOD<FAC0117
+Recientemente descubrí la
+ubicación de esa fuerza
+vital.<FAC0017<NOD<CLR<FAC0117
+En algún lugar de este
+laberinto... yace esa
+fuerza vital.<FAC0017<NOD<CLR<FAC0117
+Si se puede destruir,
+entonces las funciones de
+la isla podrían cesar.<FAC0017<NOD<CLR<FAC0117
+Je...<FAC0017<NOD<CLR<FAC0117
+Ahora mismo creo que el
+Doctor debe estar sin duda
+en un gran pánico...<FAC0017<NOD<FAC0117
+¡Fuiste enviada al corazón
+de esta isla!<FAC0017<NOD<CLR
 ....<NOD<FAC0117
-Wait, I have something
-for you...<FAC0017<NOD<CLO<WAI0040<MSG<FAC0117<GIT1018
-This is the Booster v0.8.<FAC0017<NOD<FAC0117
-This little machine will help you
-fly into the air.<FAC0017<NOD<CLR<FAC0117
-It's the only one of its kind.<FAC0017<NOD<FAC0117 
-Please take it.<FAC0017<YNJ0510<CLR<EVE0505
+Espera, tengo algo
+para ti...<FAC0017<NOD<CLO<WAI0040<MSG<FAC0117<GIT1018
+Esto es el =Booster v0.8=.<FAC0017<NOD<FAC0117
+Esta pequeña máquina te
+ayudará a volar por el aire.<FAC0017<NOD<CLR<FAC0117
+Es la única de su clase.<FAC0017<NOD<FAC0117 
+Por favor, tómala.<FAC0017<YNJ0510<CLR<EVE0505
 #0502
 <KEY<MSG
-Good luck...<NOD<END
+Buena suerte...<NOD<END
 #0503
 <KEY<MSG
 Uuhh...<NOD<END
 
 #0505
 <FAC0000<IT+0018<GIT1018
-Obtained Booster v0.8.<NOD<CLR<FAC0117
-You can hover while airborne
-by pressing the jump button.<FAC0017<NOD<CLR<FAC0117
-Use the Sub-Screen to equip
-and unequip the Booster.<FAC0017<NOD<GIT0000<CLR<FAC0117
+Obtuviste el =Booster v0.8=.<NOD<CLR<FAC0117
+Puedes flotar en el aire
+pulsando el botón de salto.<FAC0017<NOD<CLR<FAC0117
+Usa la Subpantalla para
+equipar y desequipar el
+Booster.<FAC0017<NOD<GIT0000<CLR<FAC0117
 Wooo...<FAC0017<NOD<CLR<FAC0117
-I thought I was in big trouble
-the moment I caught air.<FAC0017<NOD<FAC0117
-But, thanks to that, I was
-able to see you...<FAC0017<NOD<FAC0117
-Looks like, with this, I've used
-up my last bit of good fortune.<FAC0017<NOD<CLR<FAC0117
-Best of... luck...<FAC0217<NOD<FL+0741<FL+0834<ANP0501:0020:0000<END
+Pensé que estaba en un gran
+problema en el momento en
+que cogí aire.<FAC0017<NOD<FAC0117
+Pero, gracias a eso, pude
+verte...<FAC0017<NOD<FAC0117
+Parece que, con esto, he
+usado mi última pizca de
+buena fortuna.<FAC0017<NOD<CLR<FAC0117
+La mejor de... las
+suertes...<FAC0217<NOD<FL+0741<FL+0834<ANP0501:0020:0000<END
 
 #0510
 <CLR<GIT0000<FAC0117
-What?<FAC0017<NOD<FAC0117 You don't want it?<FAC0017<NOD<CLR<FAC0117
-Well, I suppose it is incomplete, 
-but...<FAC0017<NOD<FAC0117
-If you change your mind, 
-come back and see me.<FAC0017<NOD<CLR<FAC0117
-It's not like I'm going 
-anywhere...<FAC0017<NOD<FAC0000<CLO<FL+0745<END
+¿Qué?<FAC0017<NOD<FAC0117 ¿No lo quieres?<FAC0017<NOD<CLR<FAC0117
+Bueno, supongo que está
+incompleto, pero...<FAC0017<NOD<FAC0117
+Si cambias de opinión,
+vuelve a verme.<FAC0017<NOD<CLR<FAC0117
+No es como si fuera a
+ir a algún lado...<FAC0017<NOD<FAC0000<CLO<FL+0745<END
 
 #0520
 <MSG<FAC0117
-Oh!<FAC0017<NOD<FAC0117 You're back.<FAC0017<NOD<CLR<FAC0117
-Do you want the Booster now?<FAC0017<YNJ0521<CLR<EVE0505
+¡Oh!<FAC0017<NOD<FAC0117 Has vuelto.<FAC0017<NOD<CLR<FAC0117
+¿Quieres el Booster ahora?<FAC0017<YNJ0521<CLR<EVE0505
 
 #0521
 <CLR<GIT0000<FAC0117
-No?<FAC0017<NOD<FAC0117 Well now...<FAC0017<NOD<CLR<FAC0117
-If you change your mind, 
-come back and see me.<FAC0017<NOD<CLR<FAC0117
-It's not like I'm going 
-anywhere...<FAC0017<NOD<FAC0000<CLO<END
+¿No?<FAC0017<NOD<FAC0117 Bueno...<FAC0017<NOD<CLR<FAC0117
+Si cambias de opinión,
+vuelve a verme.<FAC0017<NOD<CLR<FAC0117
+No es como si fuera a
+ir a algún lado...<FAC0017<NOD<FAC0000<CLO<END

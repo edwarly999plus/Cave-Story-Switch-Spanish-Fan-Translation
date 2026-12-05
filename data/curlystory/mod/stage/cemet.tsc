@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0012<FAI0000<END
 #0091
@@ -22,22 +21,27 @@
 <PRI
 <FLJ1371:0201
 <MSG
-Can I help you?<NOD<END
+¿Puedo ayudarte?<NOD<END
 #0201
 <PRI<MSG
-My wife's been looking for me?!?<NOD<CLR<FAC1119
-Uh huh!<FAC1019<NOD<CLR<FAC0000
-That's probably because I haven't 
-been home in a long time.<NOD
-Fine, I'll go home.<NOD<GIT1032<DNP0200<IT+0032<CLR
-Certainly, you'll take me there, yes?<NOD<END
+¿¡Mi esposa me está
+buscando!?<NOD<CLR<FAC1119
+¡Ajá!<FAC1019<NOD<CLR<FAC0000
+Probablemente sea porque
+no he ido a casa en
+mucho tiempo.<NOD
+Bien, iré a casa.<NOD<GIT1032<DNP0200<IT+0032<CLR
+Claro, me llevarás allí,
+¿verdad?<NOD<END
 
 #0300
 <CNP0300:0000:0000
 <PRI<MSG
-Arthur's grave.<NOD
-Something is written on the headstone, <NOD<CLR<MSG<TUR
-Here rests the true Mimiga hero, Arthur.<NOD<FLJ0390:0000<CLR<MSG<FL+0390
-<CMU0010<GIT1001<IT+0001Found Arthur's Key.<WAI0160<NOD<CLO
+La tumba de Arthur.<NOD
+Algo está escrito en
+la lápida,<NOD<CLR<MSG<TUR
+Aquí descansa el verdadero
+héroe Mimiga, Arthur.<NOD<FLJ0390:0000<CLR<MSG<FL+0390
+<CMU0010<GIT1001<IT+0001Encontraste la =llave
+de Arthur=.<WAI0160<NOD<CLO
 <RMU<END
-

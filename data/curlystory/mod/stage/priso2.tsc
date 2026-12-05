@@ -1,12 +1,13 @@
-
 #0090
 <MNA<CMU0029<FAI0000<END
 #0091
 <MNA<CMU0029<FAI0001<END
 #0092
 <PRI<CMU0000<MSG<ZAM
-A black wind blows through your body.<NOD<CLR
-All weapons drop to Level 1!<NOD<CLO
+Un viento negro recorre tu
+cuerpo.<NOD<CLR
+¡Todas las armas bajan al
+Nivel 1!<NOD<CLO
 <FRE<MNA<CMU0029<FAI0002<END
 #0093
 <MNA<CMU0029<FAI0003<END
@@ -51,6 +52,6 @@ All weapons drop to Level 1!<NOD<CLO
 #0251
 <PRI<FLJ1320:0001<FL+1320<SOU0022<CNP0251:0021:0000
 <MSG
-Opened the treasure chest.<NOD<GIT1031<IT+0031<CLR
-<CMU0010Obtained the Medal of the Red Ogre.<WAI0160<NOD<RMU<END
-
+Abriste el cofre del tesoro.<NOD<GIT1031<IT+0031<CLR
+<CMU0010Obtuviste la =Medalla
+del Ogro Rojo=.<WAI0160<NOD<RMU<END

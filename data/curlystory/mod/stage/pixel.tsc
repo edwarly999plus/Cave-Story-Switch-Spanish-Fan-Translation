@@ -22,52 +22,60 @@
 <FLJ1440:0202
 <FLJ0835:0201
 <MSG<TUR
-Text is displayed on-screen...<NOD<CLR
-04.08.08 My child is born.<NOD<END
+Aparece texto en pantalla...<NOD<CLR
+04.08.08 Mi hijo ha nacido.<NOD<END
 
 #0201
 <KEY<MSG
-Text is displayed on-screen...<NOD<CLR
-<TURHow about taking a break for now?<NOD<END
+Aparece texto en pantalla...<NOD<CLR
+<TUR¿Qué tal si descansas un rato?<NOD<END>
 
 #0202
 <KEY<FL+1445<MSG
-Text is displayed on-screen...<NOD<CLR<TUR
-That reminds me, I also recorded some
-findings on that notebook.<NOD<END
+Aparece texto en pantalla...<NOD<CLR<TUR
+Ah, por cierto, también anoté
+algunos hallazgos en ese
+cuaderno.<NOD<END
 
 #0203
 <KEY<MSG
-Text is displayed on-screen...<NOD<CLR
-<TURYou can do it.<NOD<END
+Aparece texto en pantalla...<NOD<CLR
+<TURPuedes hacerlo.<NOD<END
 
 #0210
 
 #0220
 <KEY<MSG
-Nothing of interest...<NOD<END
+Nada de interés...<NOD<END
 #0221
 <KEY<MSG
-The notebook is covered in dust...<NOD<FLJ1441:0223<FLJ1445:0222<END
+El cuaderno está cubierto de
+polvo...<NOD<FLJ1441:0223<FLJ1445:0222<END
 #0222
 <KEY<MSG
-Open the notebook?<YNJ0000<FL+1441<CLR<TUR
-Robots manufactured on the surface
-have limited aquatic mobility.<NOD<CLR
-In the case of flooding, the system
-will automatically initiate a shutdown
-to prevent from short circuiting.<NOD<CLR
-Below are instructions on how to
-service flooded robots.<NOD<CLR<MSG
+¿Abrir el cuaderno?<YNJ0000<FL+1441<CLR<TUR
+Los robots fabricados en la
+superficie tienen movilidad
+acuática limitada.<NOD<CLR
+En caso de inundación, el
+sistema iniciará un apagado
+automático para evitar
+cortocircuitos.<NOD<CLR
+A continuación se explican las
+instrucciones para reparar
+robots inundados.<NOD<CLR<MSG
 .<WAI0010.<WAI0010.<WAI0010.<WAI0010.<WAI0010.<WAI0010.<WAI0010.<WAI0010<NOD<CLR<CMU0010
-Learned how to service flooded robots!<WAI0160<NOD<RMU<CLR<TUR
-Flooded systems will begin a reboot
-process automatically after using
-the above method of draining.<WAI0030<NOD<END
+¡Aprendiste a reparar robots
+inundados!<WAI0160<NOD<RMU<CLR<TUR
+Los sistemas inundados
+iniciarán un proceso de
+reinicio automáticamente tras
+usar el método de drenaje
+anterior.<WAI0030<NOD<END
 #0223
 <KEY<MSG
-There's nothing else of use written
-in the notebook.<NOD<END
+No hay nada más útil escrito
+en el cuaderno.<NOD<END
 
 #0250
 <KEY
@@ -79,43 +87,44 @@ in the notebook.<NOD<END
 <FLJ0836:0251<EVE0019
 #0251
 <KEY<MSG
-Do you want to rest?<YNJ0000<FAO0004<CMU0000<WAI0020<CLR
+¿Quieres descansar?<YNJ0000<FAO0004<CMU0000<WAI0020<CLR
 .....<NOD<CLO
 <WAI0100<LI+1000
 <DNP0210<FL-0836<FL+1440<MYD0002<RMU
 <TRA0073:0095:0015:0009
 #0252
 <KEY<MSG
-Although he's not moving, he seems
-to still be alive.<NOD<END
+Aunque no se mueve, parece
+que sigue con vida.<NOD<END
 #0253
 <KEY<MSG
-Drain the water from his body?<YNJ0000<CLO
+¿Drenar el agua de su
+cuerpo?<YNJ0000<CLO
 <FL+1442<FAO0001<CMU0000<WAI0200<FAI0001
 <WAI0150<MSG<FAC0025
 ...<NOD<CLR<CMU0014<FAC0025
 .....<NOD<CLR<ANP0260:0001:0002<FAC0119
-You're safe!<FAC0019<NOD<CLR<FAC0119
-Oh, I'm glad...<FAC0019<NOD<CLR<FAC0125
-I lost consciousness? 
-So you gave me your airtank?
-It worked!<FAC0025<NOD<CLR
-<FAC0125You should get some rest.<FAC0025<NOD<CLO<FAC0000<ANP0260:0001:0000
+¡Estás a salvo!<FAC0019<NOD<CLR<FAC0119
+Oh, me alegro...<FAC0019<NOD<CLR<FAC0125
+¿Perdí el conocimiento?
+¿Así que me diste tu
+tanque de aire? ¡Funcionó!<FAC0025<NOD<CLR
+<FAC0125Deberías descansar.<FAC0025<NOD<CLO<FAC0000<ANP0260:0001:0000
 <WAI0050
 <MSG
-He fell asleep.<NOD
+Se quedó dormido.<NOD
 <END
 #0254
 <KEY<MSG
-The restart process will take some
-time to complete.<NOD<FL+1443<END
+El proceso de reinicio tardará
+algún tiempo en completarse.<NOD<FL+1443<END
 #0255
 <KEY<MSG
-Would you like to leave him here?<YNJ0256<END
+¿Quieres dejarlo aquí?<YNJ0256<END
 #0256
 <KEY<CNP0260:0259:0000<FL+0836<FL-1440<FL+1444<END
 #0257
 <KEY<MSG
-The bed is soaked.<NOD<END
+La cama está empapada.<NOD<END
 
 #0260

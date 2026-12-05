@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0008<FAI0000<END
 #0091
@@ -19,15 +18,16 @@
 
 #0200
 <KEY<FLJ1290:0201<FL+1290<MSG
-Hey.<NOD<CLR
-This is highly unusual.
-You're a girl from the surface,
-are you not?<NOD
-Where is your quiet friend?<NOD<CLR
+Oye.<NOD<CLR
+Esto es muy inusual.
+Eres una chica de la
+superficie, ¿no?<NOD
+¿Dónde está tu callado
+amigo?<NOD<CLR
 .....<NOD<CLR
-<FAC1119No idea, green guy!<FAC1019<NOD<END
+<FAC1119¡Ni idea, tipo verde!<FAC1019<NOD<END
 #0201
 <KEY<MSG<FAC0000
-Well, you better wander around until
-the batteries run out.<NOD<END
-
+Bueno, será mejor que
+deambules por ahí hasta
+que se agoten las pilas.<NOD<END

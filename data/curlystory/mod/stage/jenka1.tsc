@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0019<FAI0000<END
 #0091
@@ -20,9 +19,9 @@
 <FLJ0591:0211
 <FLJ0590:0210
 <KEY<MSG<FAC1113
-Who are you?<FAC1013<NOD<FAC1113
-I've never seen you around 
-here before, young lady.<FAC1013<NOD<END
+¿Quién eres?<FAC1013<NOD<FAC1113
+Nunca te había visto por
+aquí, jovencita.<FAC1013<NOD<END
 #0201
 <FLJ0594:0224
 <FLJ0593:0223
@@ -31,209 +30,217 @@ here before, young lady.<FAC1013<NOD<END
 <FLJ0590:0220
 <2MV0000
 <KEY<MSG<FAC1113
-Oh, oh!<FAC1013<NOD<CLR<GIT1014<FAC1113
-That's my doggy!<FAC1013<NOD<CLR
-<GIT0000<FAC0000Gave her the Dog.<NOD<CLR<CNP0300:0130:0000<PSH0500<FAC1113
-You've returned him to me.<FAC1013<NOD<FAC1113
-That was very nice of you.<FAC1013<NOD<CLR<FAC1113
-What???<FAC1013<NOD<FAC1113
-The red flower?<FAC1013<NOD<FAC0000<CLR<CMU0000<MSG
-Oh Yeaaah!!<NOD<CLO
+¡Oh, oh!<FAC1013<NOD<CLR<GIT1014<FAC1113
+¡Ese es mi perrito!<FAC1013<NOD<CLR
+<GIT0000<FAC0000Le diste el =Perro=.<NOD<CLR<CNP0300:0130:0000<PSH0500<FAC1113
+Me lo has devuelto.<FAC1013<NOD<FAC1113
+Qué amable de tu parte.<FAC1013<NOD<CLR<FAC1113
+¿¿¿Qué???<FAC1013<NOD<FAC1113
+¿Flores Rojas?<FAC1013<NOD<FAC0000<CLR<CMU0000<MSG
+¡Oh, sííí!<NOD<CLO
 <CNP0400:0009:0000<WAI0010<MYD0002<CNP0300:0132:0002<ANP0300:0100:0002<WAI0120<CMU0011
 <CNP0400:0012:0000
 <MSG<FAC0105
-How you doin' auntie?<FAC0005<NOD<CLR<FAC1113
-Oh, it's you, Balrog.<FAC1013<NOD<ANP0300:0120:0002<FAC1113
-You look good.<FAC1013<NOD<FAC1113
-How's my stupid daughter 
-been lately?<FAC1013<NOD<CLR<FAC0014
-Ha!<NOD<FAC0105
-Stupid daughter...
-You mean Misery?<FAC0005<NOD<FAC0105
-She's also fine.<FAC0005<NOD<CLR<FAC0105
-A new master has appeared.<FAC0005<NOD<FAC0014
-This time, the surface will
-finally be ours!<NOD<CLR<FAC1113
-Are you two still trying to
-do that...<FAC1013<NOD<CLR<FAC0105
-I'm not here to cause you
-any trouble.<FAC0005<NOD<FAC0105
-I just came by to pick up the
-key to the warehouse.<FAC0005<NOD<CLR<FAC0105
-You know, the warehouse with
-the flower seeds!!<FAC0005<NOD<CLR<FAC1013
+¿Cómo estás, tía?<FAC0005<NOD<CLR<FAC1113
+Oh, eres tú, Balrog.<FAC1013<NOD<ANP0300:0120:0002<FAC1113
+Te ves bien.<FAC1013<NOD<FAC1113
+¿Cómo ha estado últimamente
+mi estúpida hija?<FAC1013<NOD<CLR<FAC0014
+¡Ja!<NOD<FAC0105
+Estúpida hija...
+¿Te refieres a Misery?<FAC0005<NOD<FAC0105
+Ella también está bien.<FAC0005<NOD<CLR<FAC0105
+Ha aparecido un nuevo amo.<FAC0005<NOD<FAC0014
+¡Esta vez, la superficie será
+finalmente nuestra!<NOD<CLR<FAC1113
+¿Todavía estáis intentando
+hacer eso...?<FAC1013<NOD<CLR<FAC0105
+No estoy aquí para causarte
+problemas.<FAC0005<NOD<FAC0105
+Solo vine a recoger la llave
+del almacén.<FAC0005<NOD<CLR<FAC0105
+Ya sabes, ¡el almacén con las
+semillas de las flores!<FAC0005<NOD<CLR<FAC1013
 .....<NOD<CLR<FAC1113
-Huh...<FAC1013<NOD<FAC1113
-I have no idea what you're
-talking about, Balrog.<FAC1013<NOD<CLR
-<ANP0400:0030:0000<FAC0014Is that so...<NOD<CLR
-You're just pretending that
-you don't know?!?<NOD<CLR<FAC0005
+Hmm...<FAC1013<NOD<FAC1113
+No tengo idea de qué estás
+hablando, Balrog.<FAC1013<NOD<CLR
+<ANP0400:0030:0000<FAC0014¿Ah, sí...?<NOD<CLR
+¡¿Estás fingiendo que no
+lo sabes?!<NOD<CLR<FAC0005
 .....<NOD<CLR<FAC0105
-I see now.<FAC0005<NOD<FAC0105
-You're going to betray us
-then--<FAC0005<NOD<FAC0105is that it?<FAC0005<NOD<CLO<CMU0000
+Ya veo.<FAC0005<NOD<FAC0105
+Entonces vas a traicionarnos,
+¿es eso?<FAC0005<NOD<FAC0105
+<FAC0005<NOD<CLO<CMU0000
 <WAI0050<FAC0105<MSG
-You'll be sorry!<FAC0005<NOD<CLO
+¡Te arrepentirás!<FAC0005<NOD<CLO
 <FAC0000<ANP0400:0010:0000<WAI0200<CMU0019
 <MSG<FAC1113<CNP0300:0130:0000
-A new master...<FAC1013<NOD<FAC1113
-It must be another idiot at it
-yet again.<FAC1013<NOD<MYD0200<CLR
+Un nuevo amo...<FAC1013<NOD<FAC1113
+Debe ser otro idiota que lo
+intenta de nuevo.<FAC1013<NOD<MYD0200<CLR
 .....<NOD<CLR<FAC1113
-About my dogs...
-I have four more still.<FAC1013<NOD<FAC1113
-My little pups...<FAC1013<NOD<CLR<FAC1113
-But these legs of mine are
-so very weak.<FAC1013<NOD<CLR<FAC1113
-Sorry for the inconvenience, 
-but would you mind finding 
-the rest of my dogs for me?<FAC1013<NOD<FL+0590<END
+Sobre mis perros...
+Todavía me quedan cuatro.<FAC1013<NOD<FAC1113
+Mis pequeños cachorros...<FAC1013<NOD<CLR<FAC1113
+Pero estas piernas mías están
+muy débiles.<FAC1013<NOD<CLR<FAC1113
+Perdona las molestias, pero
+¿te importaría encontrar al
+resto de mis perros?<FAC1013<NOD<FL+0590<END
 #0210
 <KEY<MSG<FAC1113
-Still four left...<FAC1013<NOD<FAC1113
-Sorry for the inconvenience, 
-but please find the rest of
-my dogs for me.<FAC1013<NOD<END
+Todavía quedan cuatro...<FAC1013<NOD<FAC1113
+Perdona las molestias, pero
+por favor encuentra al resto
+de mis perros.<FAC1013<NOD<END
 #0211
 <KEY<MSG<FAC1113
-Three more to go.<FAC1013<NOD<FAC1113
-I'm counting on you.<FAC1013<NOD<END
+Quedan tres más.<FAC1013<NOD<FAC1113
+Cuento contigo.<FAC1013<NOD<END
 #0212
 <KEY<MSG<FAC1113
-They've really taken a liking
-to you, child.<FAC1013<NOD<CLR<FAC1113
-Two more...<FAC1013<NOD<END
+Realmente te han tomado
+cariño, niña.<FAC1013<NOD<CLR<FAC1113
+Dos más...<FAC1013<NOD<END
 #0213
 <KEY<MSG<FAC1113
-One more...<FAC1013<NOD<FAC1113
-Why don't you give up on
-finding the red flower...<FAC1013<NOD<END
+Uno más...<FAC1013<NOD<FAC1113
+¿Por qué no te rindes en
+buscar la flor roja...?<FAC1013<NOD<END
 #0214
 <KEY<MSG<FAC1113
-You've done me a great favor,
-gathering my pups...<FAC1013<NOD<CLR<FAC1113
-Come back in a bit,
-I'll have something to reward 
-you for your effort.<FAC1013<NOD<END
+Me has hecho un gran favor,
+reuniendo a mis cachorros...<FAC1013<NOD<CLR<FAC1113
+Vuelve en un rato,
+tendré algo para recompensarte
+por tu esfuerzo.<FAC1013<NOD<END
 
 #0220
 <KEY<MSG<FAC1113
-You're fast!<FAC1013<NOD<CLR<GIT1014<FAC1113
-This is certainly one of my
-beloved little dogs.<FAC1013<NOD<CLR
-<GIT0000<FAC0000Gave her the Dog.<NOD<CLR<CNP0301:0130:0000<PSH0500<FAC1113
-By the way...<FAC1013<NOD<FAC1113
-You must be a soldier girl from
-the surface.<FAC1013<NOD<CLR
+¡Qué rápida eres!<FAC1013<NOD<CLR<GIT1014<FAC1113
+Este es sin duda uno de mis
+queridos perritos.<FAC1013<NOD<CLR
+<GIT0000<FAC0000Le diste el =Perro=.<NOD<CLR<CNP0301:0130:0000<PSH0500<FAC1113
+Por cierto...<FAC1013<NOD<FAC1113
+Debes ser una chica soldado
+de la superficie.<FAC1013<NOD<CLR
 .....<NOD<CLR<FAC1113
-It's been a long time since all
-those robots, just like you,
-came to this island.<FAC1013<NOD<FAC1113
-They were responsible for
-the deaths of so many
-defenseless Mimiga...<FAC1013<NOD<FAC1113
-And for the lives of the 
-brave men and women who 
-tried defending the Mimiga.<FAC1013<NOD<CLR<FAC1113
-Due to effects of consuming
-the forbidden red flower...<FAC1013<NOD<FAC1113
-...the cornered Mimiga became 
-utterly rabid.<FAC1013<NOD<CLR<FAC1113
-They fought back viciously 
-against the robots that had
-invaded their island.<FAC1013<NOD<CLR<FAC1113
-Who knows, had there been 
-no red flower, it's very 
-possible that the Mimiga<FAC1013<NOD<FAC1113 
-on this island might have
-been annihilated...<FAC1013<NOD<CLR<FAC1113
-Three more left.<FAC1013<NOD<FAC1113
-I know you can do it.<FAC1013<NOD<FL+0591<END
+Ha pasado mucho tiempo desde
+que todos esos robots, como
+tú, vinieron a esta isla.<FAC1013<NOD<FAC1113
+Fueron responsables de la
+muerte de tantos Mimiga
+indefensos...<FAC1013<NOD<FAC1113
+Y de las vidas de los valientes
+hombres y mujeres que
+intentaron defender a los
+Mimiga.<FAC1013<NOD<CLR<FAC1113
+Debido a los efectos de
+consumir la flor roja
+prohibida...<FAC1013<NOD<FAC1113
+...los Mimiga acorralados se
+volvieron completamente
+rabiosos.<FAC1013<NOD<CLR<FAC1113
+Lucharon ferozmente contra
+los robots que habían invadido
+su isla.<FAC1013<NOD<CLR<FAC1113
+Quién sabe, si no hubiera
+existido la flor roja, es muy
+posible que los Mimiga<FAC1013<NOD<FAC1113
+de esta isla hubieran sido
+aniquilados...<FAC1013<NOD<CLR<FAC1113
+Quedan tres.<FAC1013<NOD<FAC1113
+Sé que puedes hacerlo.<FAC1013<NOD<FL+0591<END
 #0221
 <KEY<MSG<FAC1113
 Oooh.<FAC1013<NOD<CLR<GIT1014<FAC1113
-Definitely.<FAC1013<NOD<FAC1113
-That one's mine.<FAC1013<NOD<CLR
-<GIT0000<FAC0000Gave her the Dog.<NOD<CLR<CNP0302:0130:0000<PSH0500<FAC1113
-Thank you so much.
-This one makes three...<FAC1013<NOD<CLR
+Definitivamente.<FAC1013<NOD<FAC1113
+Ese es mío.<FAC1013<NOD<CLR
+<GIT0000<FAC0000Le diste el =Perro=.<NOD<CLR<CNP0302:0130:0000<PSH0500<FAC1113
+Muchas gracias.
+Este ya son tres...<FAC1013<NOD<CLR
 .....<NOD<CLR<FAC1113
-Have you ever seen an
-enraged Mimiga?<FAC1013<NOD<CLR<FAC1113
-"Eating the red flower will 
-make me stronger."<FAC1013<NOD<FAC1113
-A great many of the Mimiga 
-believed this and chose to 
-eat the red flower.<FAC1013<NOD<FAC1113
-Then, and only then did 
-they fight back against the 
-battalions of robots.<FAC1013<NOD<CLR<FAC1113
-But...<FAC1013<NOD<CLR<FAC1113
-Do you know what happens 
-afterwards to a Mimiga 
-filled with such rage???<FAC1013<NOD<CLR
+¿Alguna vez has visto a un
+Mimiga enfurecido?<FAC1013<NOD<CLR<FAC1113
+"Comer la flor roja me hará
+más fuerte."<FAC1013<NOD<FAC1113
+Muchísimos Mimiga creyeron
+esto y eligieron comer la
+flor roja.<FAC1013<NOD<FAC1113
+Entonces, y solo entonces,
+lucharon contra los
+batallones de robots.<FAC1013<NOD<CLR<FAC1113
+Pero...<FAC1013<NOD<CLR<FAC1113
+¿Sabes qué les pasa después
+a los Mimiga llenos de
+tal furia???<FAC1013<NOD<CLR
 .....<NOD<CLR<FAC1113
-It was so terrible...<FAC1013<NOD<FAC1113
-Perhaps they couldn't 
-control themselves...<FAC1013<NOD<FAC1113
-Well, most of the Mimiga who
-consumed the red flower were
-never to be seen again.<FAC1013<NOD<CLR<FAC1113
-They went missing.<FAC1013<NOD<CLR<FAC1113
-I heard a rumor that they
-supposedly made it down to 
-the surface...<FAC1013<NOD<FAC1113
-Where the humans live.<FAC1013<NOD<CLR<FAC1113
-The thought of the enraged
-Mimiga anywhere close to
-the surface...<FAC1013<NOD<FAC1113 with humans...<FAC1013<NOD<FAC1113
-If it's really true...<FAC1013<NOD<CLR<FAC1113
-Do you yet realize it?<FAC1013<NOD<FAC1113
-Do you realize how dangerous 
-the red flower actually is?<FAC1013<NOD<CLR
+Fue tan terrible...<FAC1013<NOD<FAC1113
+Quizás no podían
+controlarse...<FAC1013<NOD<FAC1113
+Bueno, la mayoría de los
+Mimiga que consumieron la
+flor roja nunca volvieron
+a ser vistos.<FAC1013<NOD<CLR<FAC1113
+Desaparecieron.<FAC1013<NOD<CLR<FAC1113
+Oí un rumor de que
+supuestamente llegaron a
+la superficie...<FAC1013<NOD<FAC1113
+Donde viven los humanos.<FAC1013<NOD<CLR<FAC1113
+La idea de los Mimiga
+enfurecidos cerca de la
+superficie...<FAC1013<NOD<FAC1113 con humanos...<FAC1013<NOD<FAC1113
+Si es realmente cierto...<FAC1013<NOD<CLR<FAC1113
+¿Ya te das cuenta?<FAC1013<NOD<FAC1113
+¿Te das cuenta de lo
+peligrosa que es realmente
+la flor roja?<FAC1013<NOD<CLR
 .....<NOD<CLR<FAC1113
-Two more pups...<FAC1013<NOD<FL+0592<END
+Quedan dos cachorros...<FAC1013<NOD<FL+0592<END
 #0222
 <KEY<MSG<FAC1113
-You are the popular one!<FAC1013<NOD<FAC1113
-My dogs aren't very fond of 
-troublemakers either...<FAC1013<NOD<CLR<GIT1014<FAC1113
-I really do appreciate all your
-hard work so far.<FAC1013<NOD<CLR
-<GIT0000<FAC0000Gave her the Dog.<NOD<CLR<CNP0303:0130:0000<PSH0500
-<FAC0119I was sent by Dr. Booster to
-burn all the red flower seeds...<FAC0019<NOD<CLR<FAC0119
-So, how about you give me that
-warehouse key, pretty please?<FAC0019<NOD<CLR<FAC1113
-Is it the warehouse key that
-you're after?<FAC1013<NOD<FAC1113
-The same warehouse that 
-contains all the red flower
-seeds in it...<FAC1013<NOD<CLR<FAC0119
-That's the one!<FAC0019<NOD<CLR<FAC1113
-It doesn't matter to me who
-you are, understand?<FAC1013<NOD<FAC1113
-I can't give you the key to
-the warehouse, sorry.<FAC1013<NOD<FAC1113
-Opening the warehouse,<FAC1013<NOD<FAC1113
-that would be foolishly
-allowing an encore of the
-same tragedy from before...<FAC1013<NOD<CLR<FAC1113
-One, two, three and four...<FAC1013<NOD<CLR<FAC1113
-Only one more to go.<FAC1013<NOD<FL+0593<END
+¡Eres la popular!<FAC1013<NOD<FAC1113
+Mis perros tampoco son muy
+aficionados a los alborotadores...<FAC1013<NOD<CLR<GIT1014<FAC1113
+Realmente agradezco todo tu
+duro trabajo hasta ahora.<FAC1013<NOD<CLR
+<GIT0000<FAC0000Le diste el =Perro=.<NOD<CLR<CNP0303:0130:0000<PSH0500
+<FAC0119El Dr. Booster me envió a
+quemar todas las semillas
+de la flor roja...<FAC0019<NOD<CLR<FAC0119
+Así que, ¿qué tal si me das
+esa llave del almacén, por
+favor?<FAC0019<NOD<CLR<FAC1113
+¿Es la llave del almacén lo
+que buscas?<FAC1013<NOD<FAC1113
+El mismo almacén que contiene
+todas las semillas de la
+flor roja...<FAC1013<NOD<CLR<FAC0119
+¡Ese mismo!<FAC0019<NOD<CLR<FAC1113
+No me importa quién seas,
+¿entiendes?<FAC1013<NOD<FAC1113
+No puedo darte la llave del
+almacén, lo siento.<FAC1013<NOD<FAC1113
+Abrir el almacén,<FAC1013<NOD<FAC1113
+eso sería permitir tontamente
+un bis de la misma tragedia
+de antes...<FAC1013<NOD<CLR<FAC1113
+Uno, dos, tres y cuatro...<FAC1013<NOD<CLR<FAC1113
+Solo queda uno más.<FAC1013<NOD<FL+0593<END
 
 #0223
 <KEY<MSG<FAC1113
-Indeed.<FAC1013<NOD<CLR<GIT1014<FAC1113
-That's the last one.<FAC1013<NOD<CLR
-<GIT0000<FAC0000Gave her the Dog.<NOD<CLR<PSH0500<CNP0304:0130:0000<FAC1013
+En efecto.<FAC1013<NOD<CLR<GIT1014<FAC1113
+Ese es el último.<FAC1013<NOD<CLR
+<GIT0000<FAC0000Le diste el =Perro=.<NOD<CLR<PSH0500<CNP0304:0130:0000<FAC1013
 ...<FAC1013<NOD<FAC1113
-You've done me a great favor,
-gathering my pups...<FAC1013<NOD<CLR<FAC1113
-Come back in a bit,
-I'll have something to reward 
-you for your effort.<FAC1013<NOD<FL+0594<END
+Me has hecho un gran favor,
+reuniendo a mis cachorros...<FAC1013<NOD<CLR<FAC1113
+Vuelve en un rato,
+tendré algo para recompensarte
+por tu esfuerzo.<FAC1013<NOD<FL+0594<END
 #0300
 <FLJ0590:0310<END
 #0301
@@ -246,19 +253,19 @@ you for your effort.<FAC1013<NOD<FL+0594<END
 <FLJ0594:0314<END
 #0310
 <KEY<MSG
-Arf!<NOD<END
+¡Guau!<NOD<END
 #0311
 <KEY<MSG
-Woof woof!<NOD<END
+¡Guau guau!<NOD<END
 #0312
 <KEY<MSG
-Bow wow wow!<NOD<END
+¡Guau guau guau!<NOD<END
 #0313
 <KEY<MSG
-Woof woof woof woof!<NOD<END
+¡Guau guau guau guau!<NOD<END
 #0314
 <KEY<MSG
-Arf woof bow wow wow!<NOD<END
+¡Guau guau guau guau guau!<NOD<END
 #0400
 #0401
 

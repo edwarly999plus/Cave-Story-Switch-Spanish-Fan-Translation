@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0024<FAI0000<END
 #0091
@@ -20,10 +19,10 @@
 
 #0120
 <PRI<FLJ1105:0122<MSG
-What's the password?<NOD<FLJ1024:0121<END
+¿Cuál es la contraseña?<NOD<FLJ1024:0121<END
 #0121
 <MSG<FAC1119
-"yrotS evaC"!<FAC1019<NOD<CLO
+¡"yrotS evaC"!<FAC1019<NOD<CLO
 <KEY<SOU0011<ANP0120:0000:0002<FAO0003<TRA0058:0093:0012:0004
 #0122
 <KEY<SOU0011<ANP0120:0000:0002<FAO0003<TRA0058:0093:0012:0004
@@ -36,11 +35,12 @@ What's the password?<NOD<FLJ1024:0121<END
 <FLJ1023:0137
 <ITJ0025:0136
 <MSG<FAC0119
-It reads "DO NOT ENTER".<FAC0019<NOD<FAC0119
-Also, it's locked.<FAC0019<NOD<END
+Dice "NO ENTRAR".<FAC0019<NOD<FAC0119
+Además, está cerrada.<FAC0019<NOD<END
 #0136
 <SOU0022<MSG<GIT1025
-Used the Teleporter Room Key.<NOD<CLO
+Usaste la Llave de la Sala
+del Teletransportador.<NOD<CLO
 <GIT0000<FL+1023<EVE0137
 #0137
 <KEY<SOU0011<ANP0135:0000:0002<FAO0000<TRA0060:0090:0021:0009
@@ -50,7 +50,7 @@ Used the Teleporter Room Key.<NOD<CLO
 
 #0150
 <PRI<FLJ1030:0151<MSG
-You're too early...<NOD<END
+Llegas demasiado pronto...<NOD<END
 
 #0151
 <KEY<SOU0011<ANP0150:0000:0002<FAO0002
@@ -73,36 +73,39 @@ You're too early...<NOD<END
 
 #0201
 <PRI<MSG
-Red flowers are being grown in
-preparation for an attack against
-the surface.<NOD
-If what the Doctor says is true...
-well, we need to make these red
-flowers bloom at once.<NOD<END
+Se cultivan flores rojas en
+preparación para un ataque
+contra la superficie.<NOD
+Si lo que dice el Doctor es
+cierto... bueno, debemos hacer
+que estas flores rojas florezcan
+de inmediato.<NOD<END
 
 #0210
 <PRI<FLJ1020:0211
 <EVE0299
 #0211
 <PRI<MSG
-Defeating the mean killer robots will
-be so simple with the red flowers
-in our possession!<NOD
-Bloom quickly little red flower!<NOD<END
+¡Derrotar a los malvados
+robots asesinos será tan
+sencillo con las flores rojas
+en nuestro poder!<NOD
+¡Florece rápido, pequeña
+flor roja!<NOD<END
 
 #0220
 <PRI<FLJ1020:0221
 <EVE0299
 #0221
 <PRI<MSG
-Long live the great Doctor!<NOD<END
+¡Viva el gran Doctor!<NOD<END
 
 #0230
 <PRI<FLJ1020:0231
 <EVE0299
 #0231
 <PRI<MSG
-Why aren't you working...<NOD<END
+¿Por qué no trabajas...?<NOD<END
 
 #0240
 <PRI
@@ -112,25 +115,26 @@ Why aren't you working...<NOD<END
 
 #0241
 <PRI<FL+1037<MSG
-Hey there.<NOD<CLR
-You're a new face around here.<NOD
-You must be puzzled having been
-brought here so suddenly.<NOD<CLR
-Whatever.<NOD
-But don't even think about
-doing anything rash.<NOD
-If you run away and are caught,
-they're gonna toss you in jail.<NOD
-I'm safe and get to eat my meals,
-but that's only as long as I take care
-of their silly flowers.<NOD<END
+Hola.<NOD<CLR
+Eres una cara nueva por aquí.<NOD
+Debes estar desconcertado
+por haber sido traído aquí
+tan de repente.<NOD<CLR
+Como sea.<NOD
+Pero ni siquiera pienses
+en hacer algo imprudente.<NOD
+Si huyes y te atrapan,
+te tirarán a la cárcel.<NOD
+Estoy a salvo y puedo comer,
+pero solo mientras cuide
+de sus estúpidas flores.<NOD<END
 
 #0242
 <PRI<MSG
-Hey, how's it going?<NOD<CLR
-If we're lucky enough, the good old
-days will be back again soon.<NOD<CLR
-Hmm... Maybe.<NOD<END
+Hola, ¿cómo va todo?<NOD<CLR
+Si tenemos suerte, los buenos
+viejos tiempos volverán pronto.<NOD<CLR
+Hmm... Tal vez.<NOD<END
 
 
 
@@ -141,43 +145,43 @@ Hmm... Maybe.<NOD<END
 <FLJ1028:0252
 <FLJ1020:0251
 <PRI<MSG
-This sprinkler is...<NOD<CLR
-Oops!
-I can't be talking to humans.
-Not even cute ones.<NOD<END
+Este aspersor es...<NOD<CLR
+¡Ups!
+No debería hablar con humanos.
+Ni siquiera con los lindos.<NOD<END
 
 #0251
 <PRI<MSG
-These sprinklers are very useful,<NOD
-but they're so easy to break.<NOD<END
+Estos aspersores son muy útiles,<NOD
+pero son tan fáciles de romper.<NOD<END
 
 #0252
 <PRI<FL+1029<MSG
-It broke AGAIN!<NOD<CLR
+¡Se rompió OTRA VEZ!<NOD<CLR
 .....<NOD<CLR
-Hey, you, new gal!
-Go exchange this sprinkler with a
-new one that hopefully works.<NOD<END
+¡Oye, tú, chica nueva!
+Ve a cambiar este aspersor por
+uno nuevo que ojalá funcione.<NOD<END
 
 #0253
 <PRI<MSG
-GO GO GO!
-Or else the flower buds will die.<NOD
-Exchange it for a new sprinkler, 
-but hurry already!<NOD<END
+¡VE VE VE!
+O si no, los capullos morirán.<NOD
+Cámbialo por un aspersor nuevo,
+¡pero date prisa ya!<NOD<END
 
 #0254
 <PRI<MSG
-The red flower will turn us
-into the strongest warriors!<NOD
-In fact, we Mimiga have been
-this powerful all along.<NOD
-The battle fought against the
-robots wasn't just a legend.<NOD<CLR
-Hee hee.<NOD<CLR
-I wonder when they'll bloom...<NOD
-I'm getting really sick and tired
-of all this farming.<NOD<END
+¡La flor roja nos convertirá
+en los guerreros más fuertes!<NOD
+De hecho, los Mimiga siempre
+hemos sido así de poderosos.<NOD
+La batalla contra los robots
+no fue solo una leyenda.<NOD<CLR
+Ji ji.<NOD<CLR
+Me pregunto cuándo florecerán...<NOD
+Ya me estoy hartando de
+todo este cultivo.<NOD<END
 
 #0260
 <PRI
@@ -186,47 +190,49 @@ of all this farming.<NOD<END
 <FLJ1035:0261
 <FL+1035
 <MSG
-Hey, it's you.<NOD<CLR
-I caught something strange.<NOD
-You can have it, if you want.<NOD
-It's inside the bucket.<NOD<END
+Hola, eres tú.<NOD<CLR
+Atrapé algo extraño.<NOD
+Puedes quedártelo, si quieres.<NOD
+Está dentro del cubo.<NOD<END
 #0261
 <PRI<MSG
-It's inside the bucket.<NOD<END
+Está dentro del cubo.<NOD<END
 #0262
 <PRI<MSG
-What does that key belong to?<NOD<CLR
-From what I can tell, that key should
-work on a door somewhere nearby...<NOD<CLR
-I'm starved...<NOD<END
+¿A qué pertenece esa llave?<NOD<CLR
+Por lo que puedo ver, esa llave
+debería abrir una puerta cerca...<NOD<CLR
+Me muero de hambre...<NOD<END
 #0263
 <PRI<MSG
-I can't catch anything today...<NOD<END
+Hoy no puedo atrapar nada...<NOD<END
 
 #0265
 <PRI
 <FLJ1022:0267
 <FLJ1035:0266
 <MSG
-It's a bucket used for storing fish.<NOD<END
+Es un cubo para guardar peces.<NOD<END
 
 #0266
 <PRI<FL+1022
 <MSG
-Peeked inside of the bucket.<NOD
-Inspecting carefully, you see an item
-of some kind, shining within.<NOD<CLR<GIT1025<IT+0025<CLR
-<CMU0010Obtained the Teleporter Room Key.<WAI0160<NOD<RMU<END
+Miraste dentro del cubo.<NOD
+Al inspeccionar con cuidado, ves
+algo brillante de algún tipo.<NOD<CLR<GIT1025<IT+0025<CLR
+<CMU0010Obtuviste la Llave de la
+Sala del Teletransportador.<WAI0160<NOD<RMU<END
 #0267
 <PRI<MSG
-There's nothing else in the bucket...<NOD<END
+No hay nada más en el cubo...<NOD<END
 
 #0299
 <PRI<MSG
 .....<NOD<END
 <PRI<CMU0000<MSG
-You must be a killer robot girl!<NOD<FAO0004<MYD0002<CLR
-Captured...<NOD<TRA0057:0094:0011:0014
+¡Debes ser una chica robot
+asesina!<NOD<FAO0004<MYD0002<CLR
+Capturada...<NOD<TRA0057:0094:0011:0014
 
 
 #0300
@@ -238,28 +244,31 @@ Captured...<NOD<TRA0057:0094:0011:0014
 <FLJ1041:0311
 <FLJ1044:0312
 <MSG
-The Doctor from the surface is using
-the Mimiga of this island to grow red
-flowers for him.<NOD<CLR
-Similar kinds of events have occurred
-in the past, too...<NOD<END
+El Doctor de la superficie usa
+a los Mimiga de esta isla para
+cultivar flores rojas para él.<NOD<CLR
+Eventos similares también han
+ocurrido en el pasado...<NOD<END>
 #0311
 <PRI<MSG
-This boy fell down near the spring.<NOD
-He doesn't remember who he is...<NOD<CLR
-Probably scrap metal now.<NOD<FL+1044<EVE0312
+Este chico cayó cerca del
+manantial.<NOD
+No recuerda quién es...<NOD<CLR
+Probablemente ahora sea
+chatarra.<NOD<FL+1044<EVE0312
 #0312
 <PRI<MSG
-Just one thing...<NOD
-I've heard about some kinda special
-mushroom that supposedly helps
-recover one's memory if eaten.<NOD
-I wonder if that'll maybe work on this
-poor kid, too?<NOD<END
+Solo una cosa...<NOD
+He oído sobre un tipo especial
+de seta que supuestamente
+ayuda a recuperar la memoria
+si se come.<NOD
+Me pregunto si quizás también
+funcione en este pobre chico.<NOD<END
 #0313
 <PRI<MSG
-His memory is back...
-But he's not very talkative...<NOD<END
+Su memoria ha vuelto...
+Pero no habla mucho...<NOD<END
 
 
 
@@ -269,66 +278,69 @@ But he's not very talkative...<NOD<END
 <FLJ1045:0324
 <ITJ0024:0321
 <FL+1041<MSG<FAC0119
-Hey!<FAC0019<NOD<ITJ0034:0322<END
+¡Oye!<FAC0019<NOD<ITJ0034:0322<END
 #0321
 <PRI<MSG<FAC0120
-Still not there...<FAC0020<NOD<FAC0120
-It's me, you know.<FAC0020<NOD<FAC0120
-This is just a mask...<FAC0020<NOD<ITJ0034:0322<END
+Todavía no está...<FAC0020<NOD<FAC0120
+Soy yo, sabes.<FAC0020<NOD<FAC0120
+Esto es solo una máscara...<FAC0020<NOD<ITJ0034:0322<END
 
 #0322
 <FAC0000<MSG<GIT1034
-Do you want to use the Ma Pignon?<YNJ0000<GIT0000<IT-0034<CMU0000<CLR
-Stuffed it into his mouth.<NOD<CLR<CLO<WAI0050<EQ-0064<WAI0050
+¿Quieres usar la Ma Pignon?<YNJ0000<GIT0000<IT-0034<CMU0000<CLR
+Se la metiste en la boca.<NOD<CLR<CLO<WAI0050<EQ-0064<WAI0050
 <MSG<FAC0025
 . . . . .<NOD<CLR<FAC1127
-Curly!!<NOD<FAC1127
-It's me!
-Quote!<FAC1027<NOD<CLR<FAC1127
-You and I are...<FAC1027<NOD<CLR
-<FAC0125Yes!<FAC0025<NOD<CLR<FAC0125
-Remember, a great number
-of us robots were sent to
-this island...<FAC0025<NOD<FAC0125
-We were sent by the
-countries of the surface.<FAC0025<NOD<CLR<FAC0125
-The purpose of the mission...<FAC0025<NOD<FAC0125
-it was the incredible
-slumbering power found on
-this floating island...<FAC0025<NOD<FAC0125
-And it was also about the
-Demon Crown.<FAC0025<NOD<FAC0125
-But you and I were different.<FAC0025<NOD<CLR<FAC0125
-We were sent on a mission to
-destroy that power.<FAC0025<NOD<CLR<FAC0125
-The island, it was in a mess
-when we landed.<FAC0025<NOD<FAC0125
-Ravaged by the robots...<FAC0025<NOD<CLR<FAC0125
-They murdered scores of
-poor little Mimiga...<FAC0025<NOD
-<FAC0120It was horrible...<FAC0020<NOD<CLR<FAC0125
-And finally, one man seized
-the Demon Crown.<FAC0025<NOD<CLR<FAC0125
-The robots' mission was
-complete and the island fell
-totally silent.<FAC0025<NOD<CLR<FAC0125
-But that was simply the 
-beginning of the tragedy.<FAC0025<NOD<FAC0125
-The man who was able to
-capture the crown turned
-the Mimiga into beasts,<FAC0025<NOD<FAC0125
-and they began attacking
-the surface.<FAC0025<NOD<CLR<FAC0125
-We faced him and tried our best
-to defeat him.<FAC0025<NOD<FAC0125
-I was with you then.<FAC0025<NOD<CLR<FAC0125
-Remember?<FAC0025<NOD<CLR<FAC0125
-The crown bearer was
-surely injured by both our
-attacks that time.<FAC0025<NOD<CLR
-<FAC0119How about you?
-Do you recall something?
-Anything?<FAC0019<NOD<CLO
+¡Curly!<NOD<FAC1127
+¡Soy yo!
+¡Quote!<FAC1027<NOD<CLR<FAC1127
+Tú y yo somos...<FAC1027<NOD<CLR
+<FAC0125¡Sí!<FAC0025<NOD<CLR<FAC0125
+Recuerda, un gran número
+de nosotros, los robots,
+fuimos enviados a esta isla...<FAC0025<NOD<FAC0125
+Fuimos enviados por los
+países de la superficie.<FAC0025<NOD<CLR<FAC0125
+El propósito de la misión...<FAC0025<NOD<FAC0125
+era el increíble poder
+que dormita en esta isla
+flotante...<FAC0025<NOD<FAC0125
+Y también tenía que ver con
+la Corona Demoníaca.<FAC0025<NOD<FAC0125
+Pero tú y yo éramos
+diferentes.<FAC0025<NOD<CLR<FAC0125
+Fuimos enviados en una misión
+para destruir ese poder.<FAC0025<NOD<CLR<FAC0125
+La isla estaba hecha un desastre
+cuando aterrizamos.<FAC0025<NOD<FAC0125
+Devastada por los robots...<FAC0025<NOD<CLR<FAC0125
+Asesinaron a decenas de
+pobres pequeños Mimiga...<FAC0025<NOD
+<FAC0120Fue horrible...<FAC0020<NOD<CLR<FAC0125
+Y al final, un hombre se
+apoderó de la Corona
+Demoníaca.<FAC0025<NOD<CLR<FAC0125
+La misión de los robots se
+completó y la isla quedó
+totalmente en silencio.<FAC0025<NOD<CLR<FAC0125
+Pero eso fue solo el
+comienzo de la tragedia.<FAC0025<NOD<FAC0125
+El hombre que logró capturar
+la corona convirtió a los
+Mimiga en bestias,<FAC0025<NOD<FAC0125
+y comenzaron a atacar
+la superficie.<FAC0025<NOD<CLR<FAC0125
+Lo enfrentamos y dimos lo
+mejor de nosotros para
+derrotarlo.<FAC0025<NOD<FAC0125
+Yo estaba contigo entonces.<FAC0025<NOD<CLR<FAC0125
+¿Recuerdas?<FAC0025<NOD<CLR<FAC0125
+El portador de la corona
+seguramente quedó herido
+por nuestros ataques.<FAC0025<NOD<CLR
+<FAC0119¿Y tú?
+¿Recuerdas algo?
+¿Lo recuerdas?<FAC0019<NOD<CLO
 <FL+1045<RMU<FLJ1020:0323<EVE0324<END
 
 #0323
@@ -336,119 +348,130 @@ Anything?<FAC0019<NOD<CLO
 
 #0324
 <PRI<MSG<FAC0119
-I'm glad you're fine now.<FAC0019<NOD<FAC0119
-Don't worry about me!<FAC0019<NOD<CLR<FAC0125
-Oh,<FAC0025<NOD<FAC0125 for me?<FAC0025<NOD<CLR<FAC0119
-You want me to<GIT1039 keep this?<FAC0019<NOD<CLR<FAC0000
-<FL+1046<IT+0039Obtained the Iron Bond.<WAI0020<NOD<GIT0000<END
+Me alegra que estés bien
+ahora.<FAC0019<NOD<FAC0119
+¡No te preocupes por mí!<FAC0019<NOD<CLR<FAC0125
+Oh,<FAC0025<NOD<FAC0125¿para mí?<FAC0025<NOD<CLR<FAC0119
+¿Quieres que<GIT1039 me
+quede con esto?<FAC0019<NOD<CLR<FAC0000
+<FL+1046<IT+0039Obtuviste el
+=Vínculo de Hierro=.<WAI0020<NOD<GIT0000<END
 
 
 #0325
 <PRI<MSG<FAC0119
-You'll be fine.
-Get some sleep!<FAC0019<NOD<END
+Estarás bien.
+¡Duerme un poco!<FAC0019<NOD<END
 
 #0350
 <PRI<MSG
-Do you want to launch the Rocket?<YNJ0000<CLO
+¿Quieres lanzar el Cohete?<YNJ0000<CLO
 <ANP0350:0010:0000<END
 
 #0360
 <PRI<MSG<FAC0128
-I'm back!<FAC0028<NOD<CLR<FAC0128
-Trying to hide was useless.
-And the rocket would never
-be completed without me!<FAC0028<NOD<CLR<FAC0128
-By the way...<FAC0028<NOD<CLR<FAC0128
-If you defeat the Doctor,<FAC0028<NOD<FAC0128
-think I'll become a human
-once more?<FAC0028<NOD<END
+¡He vuelto!<FAC0028<NOD<CLR<FAC0128
+Esconderse era inútil.
+¡Y el cohete nunca se habría
+completado sin mí!<FAC0028<NOD<CLR<FAC0128
+Por cierto...<FAC0028<NOD<CLR<FAC0128
+Si derrotas al Doctor,<FAC0028<NOD<FAC0128
+¿crees que volveré a ser
+humano una vez más?<FAC0028<NOD<END
 
 #0370
 <PRI<FLJ1034:0380<MSG<FAC0122<FL+1034
-Did you sleep well?<FAC0022<NOD<CLR<FAC0122
-The rocket is finished.<FAC0022<NOD<CLR<FAC0122
-Surely, you can beat the
-Doctor, yes?<FAC0022<NOD<FAC0122
-I believe you can.<FAC0022<NOD<CLR<FAC0122
-Please take this...<FAC0022<NOD<CLO<FAC0000<FLJ0162:0371
+¿Dormiste bien?<FAC0022<NOD<CLR<FAC0122
+El cohete está terminado.<FAC0022<NOD<CLR<FAC0122
+Seguro que puedes vencer
+al Doctor, ¿verdad?<FAC0022<NOD<FAC0122
+Creo que puedes.<FAC0022<NOD<CLR<FAC0122
+Por favor, toma esto...<FAC0022<NOD<CLO<FAC0000<FLJ0162:0371
 <IT+0018<GIT1018
 <CMU0010<MSG
-The Booster v0.8 was returned.<WAI0160<NOD<RMU<CLO
+Se devolvió el =Booster v0.8=.<WAI0160<NOD<RMU<CLO
 <GIT0000<EVE0375
 
 #0371
 <IT+0023<GIT1023
 <CMU0010<MSG
-The Booster v2.0 was returned.<WAI0160<NOD<RMU<CLO
+Se devolvió el =Booster v2.0=.<WAI0160<NOD<RMU<CLO
 <GIT0000<EVE0375
 
 #0375
 <PRI<MSG<FAC0122
-You won't need that mask
-any longer.<FAC0022<NOD<CLO<FAC0000
+Ya no necesitarás esa
+máscara.<FAC0022<NOD<CLO<FAC0000
 <MSG<GIT1024<IT-0024<EQ-0064<FL-1020
-She took the Mimiga Mask.<NOD<CLO<GIT0000<EVE0380
+Ella tomó la =Máscara Mimiga=.<NOD<CLO<GIT0000<EVE0380
 
 #0380
 <PRI<MSG<FAC0122
-Directly above us is a way
-that leads to the throne.<FAC0022<NOD<FAC0122
-You should be able to make
-it there using this rocket.<FAC0022<NOD<CLR<FAC0122
-The Mimiga in the Plantation 
-are all gone now.<FAC0022<NOD<CLR<FAC0122
-...That means the red flower
-might have already been
-put to use.<FAC0022<NOD<CLR<FAC0122
-Well then.<FAC0022<NOD<CLR<FAC0122
-Please get on the rocket and
-hurry to the Doctor's throne.<FAC0022<NOD<END
+Justo encima de nosotros hay
+un camino que lleva al trono.<FAC0022<NOD<FAC0122
+Deberías poder llegar allí
+usando este cohete.<FAC0022<NOD<CLR<FAC0122
+Los Mimiga de la Plantación
+ya no están.<FAC0022<NOD<CLR<FAC0122
+...Eso significa que la flor
+roja quizás ya se haya
+usado.<FAC0022<NOD<CLR<FAC0122
+Bien entonces.<FAC0022<NOD<CLR<FAC0122
+Por favor, súbete al cohete
+y date prisa al trono del
+Doctor.<FAC0022<NOD<END
 
 #0400
 <PRI<FLJ1102:0401<MSG
-It's gushing water at a furious rate.<NOD<END
+Sale agua a borbotones a
+una velocidad furiosa.<NOD<END
 #0401
 <PRI<MSG
-Oy! I'm in trouble if you 
-take that!<NOD<END
+¡Oy! ¡Tendré problemas si
+te llevas eso!<NOD<END
 
 #0410
 <PRI<FLJ1102:0411<MSG
-It's gushing water at a furious rate.<NOD<END
+Sale agua a borbotones a
+una velocidad furiosa.<NOD<END
 #0411
 <PRI<MSG
-Oy! I'm in trouble if you
-take that!<NOD<END
+¡Oy! ¡Tendré problemas si
+te llevas eso!<NOD<END
 
 #0415
 <PRI<MSG
-It has stopped.<NOD<FLJ1029:0416<END
+Se ha detenido.<NOD<FLJ1029:0416<END
 #0416
 <PRI<DNP0415<FL-1028<GIT1028<IT+0028<MSG
-<CMU0010Obtained the Broken Sprinkler.<WAI0160<NOD<RMU<END
+<CMU0010Obtuviste el =Aspersor
+Roto=.<WAI0160<NOD<RMU<END
 
 #0450
 <PRI<FLJ1040:0451<FL+1040<MSG
-It's been a while.<NOD
-WOOF!<NOD<CLR
-I've been hired as a courier...<NOD
-This is for you.<NOD<CLR<SOU0022<CMU0016<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0005
-Max life increased by 5.<NOD<GIT0000<ITJ0015:0451<CLR
-Oh, and this, too...<NOD<CLR
-<CMU0010<GIT1015<IT+0015<GIT1015Obtained a Life Pot.<WAI0160<NOD<GIT0000<RMU<EVE0451
+Ha pasado un tiempo.<NOD
+¡GUAU!<NOD<CLR
+Me han contratado como
+mensajero...<NOD
+Esto es para ti.<NOD<CLR<SOU0022<CMU0016<GIT1006
+Obtuviste una =Cápsula
+de Energía=.<WAI0160<NOD<RMU<ML+0005
+Vida máxima aumentada en 5.<NOD<GIT0000<ITJ0015:0451<CLR
+Ah, y esto también...<NOD<CLR
+<CMU0010<GIT1015<IT+0015<GIT1015Obtuviste una =Poción
+de Vida=.<WAI0160<NOD<GIT0000<RMU<EVE0451
 <END
 #0451
 <PRI<MSG
-You're going to fight the Doctor.<NOD
-You have my support!
-Tell Quote I said hello!<NOD<END
+Vas a luchar contra el
+Doctor.<NOD
+¡Tienes mi apoyo!
+¡Dile hola a Quote de mi parte!<NOD<END
 
 #0460
 <PRI<MSG<TUR
-Careful with the spitting Gunfish! 
-Note: They can be used as steps.<NOD<END
+¡Cuidado con el pez que escupe!
+Nota: Pueden usarse como escalones.<NOD<END
 
 #0480
 <KEY<HMC
@@ -463,12 +486,12 @@ Note: They can be used as steps.<NOD<END
 #0500
 <PRI<SOU0022<DNP0500<CMU0016
 <MSG<GIT1006
-Obtained a Life Capsule.<WAI0160<NOD<RMU<ML+0004
-Max life increased by 4.<NOD<END
+Obtuviste una =Cápsula
+de Energía=.<WAI0160<NOD<RMU<ML+0004
+Vida máxima aumentada en 4.<NOD<END
 
 
 #1200
 <KEY<ANP1200:0020:0000
 <FON1200:0016<FAI0001
 <WAI0100<FAO0001<FMU<WAI0200<TRA0091:0100:0004:0001
-

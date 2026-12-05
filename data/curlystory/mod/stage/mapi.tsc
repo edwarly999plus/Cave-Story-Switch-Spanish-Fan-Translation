@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0000<FAI0000<END
 #0091
@@ -19,7 +18,7 @@
 <FAO0004<TRA0016:0094:0032:0002
 #0101
 <PRI<MSG
-It won't open!<NOD<END
+¡No abre!<NOD<END
 
 
 #0400
@@ -28,66 +27,74 @@ It won't open!<NOD<END
 <FLJ1563:0420
 <FLJ1562:0411
 <FLJ1561:0403<MSG
-You got some business with me?<YNJ0401<FLJ1044:0402<CLR
-Yeah right, blondie!<NOD<CLR
-You don't have any business with me!<NOD<END
+¿Tienes algún asunto conmigo?<YNJ0401<FLJ1044:0402<CLR
+¡Claro que no, rubita!<NOD<CLR
+¡No tienes ningún asunto
+conmigo!<NOD<END
 
 #0401
 <KEY<MSG
-Heh heh. 
-See you later.<NOD<END
+Je je.
+Hasta luego.<NOD<END
 
 #0402
 <KEY<FL+1561<MSG
-Hm, amnesia?<NOD
-Oh, that's terrible.<NOD<EVE0403
+Hm, ¿amnesia?<NOD
+Oh, eso es terrible.<NOD<EVE0403
 #0403
 <KEY<MSG
-Do you want the Mushroom Badge?<YNJ0408<EVE0404<END
+¿Quieres la =Insignia de
+Seta=?<YNJ0408<EVE0404<END
 
 #0404
 <KEY<MSG
-But you don't really need it then?<YNJ0405<EVE0408
+¿Pero entonces no la
+necesitas?<YNJ0405<EVE0408
 #0405
 <KEY<MSG
-Wait, you really do want it?<YNJ0409<EVE0406
+Espera, ¿de verdad la
+quieres?<YNJ0409<EVE0406
 #0406
 <KEY<MSG
-You REALLY want it no matter what?<YNJ0409<EVE0407
+¿La quieres DE VERDAD pase
+lo que pase?<YNJ0409<EVE0407
 #0407
 <KEY<MSG
-Then you don't need it?<YNJ0410<EVE0409
+¿Entonces no la necesitas?<YNJ0410<EVE0409
 
 #0408
 <KEY<MSG
-Oh, I see then.<NOD<END
+Oh, ya veo entonces.<NOD<END
 #0409
 <KEY<MSG
-You don't need it...<NOD<END
+No la necesitas...<NOD<END
 
 #0410
 <KEY<MSG
-Well then, I'll give it to you.<NOD<CLR<GIT1033<IT+0033<FL+1562<CLR
-<CMU0010Obtained the Mushroom Badge.<WAI0160<NOD<RMU<END
+Bueno entonces, te la daré.<NOD<CLR<GIT1033<IT+0033<FL+1562<CLR
+<CMU0010Obtuviste la =Insignia
+de Seta=.<WAI0160<NOD<RMU<END
 
 #0411
 <KEY<MSG
-WHAAAAAAAAAAAT!<NOD<END
+¡¿QUEEEEEEEE?!<NOD<END
 
 #0420
 <KEY<MSG
-Ack!<NOD
-Found me out!<NOD<CLR
-That's just a normal badge.<NOD<CLR
+¡Ack!<NOD
+¡Me descubriste!<NOD<CLR
+Solo es una insignia normal.<NOD<CLR
 .....<NOD<CLR
-Say what?!?<NOD
-You say you're going to eat me?!<NOD<CLR
-I'm a very, very valuable mushroom!
-And the only one in this cave, too!<NOD<CLR
-Snap!<NOD
-Don't think for one minute that I'll let
-you eat me without me putting up a fight!<NOD<CLR<CMU0004
-IT'S ON!!<NOD<CLO<FL+1564
+¡¿Qué dices?!<NOD
+¡¿Dices que vas a comerme?!<NOD<CLR
+¡Soy una seta muy, muy
+valiosa! ¡Y la única en esta
+cueva, además!<NOD<CLR
+¡Rayos!<NOD
+¡No pienses ni por un minuto
+que dejaré que me comas sin
+pelear!<NOD<CLR<CMU0004
+¡¡EMPECEMOS!!<NOD<CLO<FL+1564
 <CNP0500:0313:0000<WAI0002
 <ANP0500:0100:0000<DNP0400
 <BSL0500<END
@@ -96,7 +103,6 @@ IT'S ON!!<NOD<CLO<FL+1564
 #0500
 <KEY<CMU0000<ANP0500:0500:0005<WAI0150
 <MSG
-I've... lost.<NOD
-... to a girl.<NOD<CLR<GIT1034<IT+0034<FL-1564<CLR<DNP0500
-<CMU0010Obtained Ma Pignon.<WAI0160<NOD<RMU<END
-
+He... perdido.<NOD
+... contra una chica.<NOD<CLR<GIT1034<IT+0034<FL-1564<CLR<DNP0500
+<CMU0010Obtuviste el =Ma Pignon=.<WAI0160<NOD<RMU<END

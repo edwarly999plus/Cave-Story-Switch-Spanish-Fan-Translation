@@ -28,24 +28,26 @@
 
 #0120
 <PRI<FLJ1393:0121<MSG
-It won't open!<NOD<END
+¡No abre!<NOD<END
 #0121
 <KEY<FAO0004<FOM0016<TRA0079:0094:0013:0008
 
 
 #0199
 <PRI<CMU0033<MSG
-Good work on the debugging!
-It's still under construction 
-ahead...<NOD<RMU<END
+¡Buen trabajo con la
+depuración!
+Todavía está en
+construcción más adelante...<NOD<RMU<END
 
 #0200
 <KEY<MYD0000<DNP0200<MSG
-You'll fall beyond this point!<NOD<END
+¡Caerás más allá de
+este punto!<NOD<END>
 
 #0201
 <PRI<MSG<TUR
-End of the road!<NOD<END
+¡Fin del camino!<NOD<END>
 
 #0210
 <PRI<FLJ1191:0211<FLJ1192:0212
@@ -72,20 +74,23 @@ End of the road!<NOD<END
 <WAI0080<ANP0299:0020:0002
 <SPS<WAI0020
 <MSG
-The helicopter's good to go!<NOD<CLO<FAI0001<WAI0050
+¡El helicóptero está listo!<NOD<CLO<FAI0001<WAI0050
 <CNP0291:0217:0000<ANP0291:0040:0000<WAI0050
 <ANP0290:0000:0000<WAI0020
 <MSG<FAC1128
-Fuel level's sufficient.
-We can depart anytime!<FAC1028<NOD<CLR<FAC1128
-Ha ha...<FAC1028<NOD<CLR<FAC1128
-I never would have thought 
-that we'd be able to safely
-get back to the surface...<FAC1028<NOD<CLO<FAC0000
+El nivel de combustible
+es suficiente.
+¡Podemos partir cuando
+queramos!<FAC1028<NOD<CLR<FAC1128
+Ja ja...<FAC1028<NOD<CLR<FAC1128
+Nunca habría pensado
+que podríamos volver
+sanos y salvos a la
+superficie...<FAC1028<NOD<CLO<FAC0000
 <ANP0291:0050:0000<WAI0016
 <MSG<FAC0122
-I wonder if those kids
-are safe or not...<FAC0022<NOD<CLO
+Me pregunto si ellos
+estarán bien...<FAC0022<NOD<CLO
 <FAC0000<WAI0016
 <QUA0010
 <ANP0290:0003:0000
@@ -96,9 +101,9 @@ are safe or not...<FAC0022<NOD<CLO
 <ANP0291:0042:0000
 <ANP0290:0000:0000
 <MSG<FAC1128
-An earthquake?!?<FAC1028<NOD<CLR<FAC0122
-Something has happened
-to the core!<FAC0022<NOD<CLO
+¿¡Un terremoto!?<FAC1028<NOD<CLR<FAC0122
+¡Algo le ha pasado
+al núcleo!<FAC0022<NOD<CLO
 <FAO0003<FOM0016<CPS<MYD0002<TRA0068:0600:0024:0013
 <END
 
@@ -110,9 +115,9 @@ to the core!<FAC0022<NOD<CLO
 <ANP0305:0011:0002
 <ANP0280:0010:0000
 <FON0305:0016<MS3<FAC1103
-Curly, this way!<FAC1003<NOD<FAC1103
-You'll be squished if you 
-don't run fast enough!<FAC1003<NOD<FON0280:0016<CLO
+¡Curly, por aquí!<FAC1003<NOD<FAC1103
+¡Te aplastarán si no
+corres lo bastante rápido!<FAC1003<NOD<FON0280:0016<CLO
 <ANP0305:0030:0000<WAI0060
 <DNP0305<FL-1391<END
 #0320Su-2
@@ -121,15 +126,15 @@ don't run fast enough!<FAC1003<NOD<FON0280:0016<CLO
 <KEY<DNP0330<MYD0000<ANP0320:0000:0002
 <WAS<WAI0050
 <FON0320:0016<MSG<FAC1101
-Oh no! 
-It's a dead end!<FAC1001<NOD<FAC1101
-We hafta jump!<FAC1001<NOD<CLR<FAC1101
-I don't want to be smashed 
-by the stones!<FAC1001<NOD<CLR<FAC1101
-Can you do it?!?<FAC1001<NOD<FAC1101
-C'mon!
-Jump as far as you 
-possibly can!<FAC1001<NOD<CLO<KEY
+¡Oh no!
+¡Es un callejón sin salida!<FAC1001<NOD<FAC1101
+¡Tenemos que saltar!<FAC1001<NOD<CLR<FAC1101
+¡No quiero que me aplasten
+las piedras!<FAC1001<NOD<CLR<FAC1101
+¿¡Puedes hacerlo!?<FAC1001<NOD<FAC1101
+¡Vamos!
+¡Salta lo más lejos
+que puedas!<FAC1001<NOD<CLO<KEY
 <ANP0320:0000:0000<WAI0050
 <ANP0320:0030:0000<WAI0012
 <ANP0320:0040:0000<WAI0050
@@ -144,10 +149,10 @@ possibly can!<FAC1001<NOD<CLO<KEY
 <DNP0307<DNP0280
 <WAI0100<FAI0004
 <MSG<FAC1122
-The island, it's falling...<FAC1022<NOD<CLR<FAC1128
-It's too dangerous to wait 
-any longer!<FAC1028<NOD<CLR<FAC1128
-We need to leave NOW!<FAC1028<NOD<CLO<FAO0004
+La isla, está cayendo...<FAC1022<NOD<CLR<FAC1128
+¡Es demasiado peligroso
+esperar más!<FAC1028<NOD<CLR<FAC1128
+¡Tenemos que irnos YA!<FAC1028<NOD<CLO<FAO0004
 <CMU0035<TRA0049:1200:0098:0006
 
 #0500

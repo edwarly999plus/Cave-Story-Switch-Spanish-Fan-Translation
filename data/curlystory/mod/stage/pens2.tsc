@@ -1,4 +1,3 @@
-
 #0090
 <MNA<CMU0021<FAI0000<END
 #0091
@@ -15,61 +14,65 @@
 #0700
 <KEY<FL-0440<FL-0443<CMU0021<FAI0004
 <MSG
-Connecting to network.<WAI0050
+Conectando a la red.<WAI0050
 <MSG
-Logged on.<WAI0050
+Sesión iniciada.<WAI0050
 <MSG
-Starting IM chat.<WAI0100<CLR
+Iniciando chat.<WAI0100<CLR
 <MSG<FAC1001
 Sue: Kazuma<NOD
-Sue: are you there?<NOD
-Sue: you okay?<NOD<FAO0004<TRA0018:0700:0005:0000
+Sue: ¿estás ahí?<NOD
+Sue: ¿estás bien?<NOD<FAO0004<TRA0018:0700:0005:0000
 #0701
 <KEY<FAI0004<MSG<FAC1001
-Sue: Yeah, it's me<NOD
-Sue: Sue Sakamoto, your sis<NOD<CLR
-Sue: so you were able to 
-escape too?<NOD
-Sue: where are you at now?<NOD
-Sue: I found the dragon eggs<NOD
-Sue: is mom with you?<NOD<FAO0004<TRA0018:0701:0005:0000
+Sue: Sí, soy yo<NOD
+Sue: Sue Sakamoto, tu hermana<NOD<CLR
+Sue: ¿tú también pudiste
+escapar?<NOD
+Sue: ¿dónde estás ahora?<NOD
+Sue: encontré los huevos de
+dragón<NOD
+Sue: ¿mamá está contigo?<NOD<FAO0004<TRA0018:0701:0005:0000
 #0702
 <KEY<FAI0004<MSG<FAC1001
-Sue: I found one that's almost
-ready to hatch<NOD
-Sue: but it's locked up with
-a password<NOD
-Sue: can we do something 
-about that?<NOD<FAC0000<CLR<MSG
-Retrieving information for "Kazuma".<WAI0150<CLR<TUR
-Complete.<NOD<CLR
-Location: Bushlands Structure D<NOD
-Currently searching for functional
-teleporters.<NOD<CLR
-Teleporter: Preparing connection with
-Bushlands...<NOD<CLR
+Sue: Encontré uno que casi
+está listo para eclosionar<NOD
+Sue: pero está cerrado con
+una contraseña<NOD
+Sue: ¿podemos hacer algo
+al respecto?<NOD<FAC0000<CLR<MSG
+Recuperando información de
+"Kazuma".<WAI0150<CLR<TUR
+Completo.<NOD<CLR
+Ubicación: Estructura D de
+Grasstown<NOD
+Buscando teletransportadores
+funcionales.<NOD<CLR
+Teletransportador: Preparando
+conexión con Grasstown...<NOD<CLR
 <MSG<FAC1001
-Sue: anyhow, I'm on my way 
-to go help you.<NOD
-Sue: just stay right there<NOD<FAO0004<TRA0018:0702:0005:0000
+Sue: en fin, voy de camino
+a ayudarte.<NOD
+Sue: solo quédate ahí<NOD<FAO0004<TRA0018:0702:0005:0000
 #0703
 <KEY<CNP0700:0042:0000<FAI0004<MSG
 .....<NOD<CLR
-Is that girl ready yet???<NOD<CLR
-<SOU0011<CNP0710:0061:0000<CNP0711:0074:0000<WAI0020<CMU0000<ANP0700:0000:0002!!!<NOD
+¿¿¿Ya está lista esa
+chica???<NOD<CLR
+<SOU0011<CNP0710:0061:0000<CNP0711:0074:0000<WAI0020<CMU0000<ANP0700:0000:0002¡¡¡!<NOD
 <CLO<ANP0710:0008:0000<WAI0016<ANP0710:0000:0000
 <MSG<FAC0107
-Welcome back.<FAC0007<NOD<FAC0107
-I've been waiting...<FAC0007<NOD<CLR<FAC1102
-Now what?<FAC1002<NOD<FAC1102
-I'm busy.<FAC1002<NOD<CLR<FAC0107
-Toroko has been taken to
-the Doctor!<FAC0007<NOD<CLR<FAC1101
-What?!<FAC1001<NOD<CLR<FAC0109
-And we're holding you 
-responsible for this!<FAC0009<NOD<FAC0000<CLO
+Bienvenida.<FAC0007<NOD<FAC0107
+He estado esperando...<FAC0007<NOD<CLR<FAC1102
+¿Ahora qué?<FAC1002<NOD<FAC1102
+Estoy ocupada.<FAC1002<NOD<CLR<FAC0107
+¡Se han llevado a Toroko
+al Doctor!<FAC0007<NOD<CLR<FAC1101
+¡¿Qué?!<FAC1001<NOD<CLR<FAC0109
+¡Y te consideramos
+responsable de esto!<FAC0009<NOD<FAC0000<CLO
 <ANP0710:0008:0000<WAI0100<FAO0004<MSG
-<FAC0003Let go of ME!!!<NOD<CLR<FAC0007
+<FAC0003¡¡¡Suéltame!!!<NOD<CLR<FAC0007
 .....<NOD<TRA0001:0099:0008:0008
 <END
 <END
