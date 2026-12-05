@@ -39,7 +39,7 @@
 ¡Me acordaré de esto!<FAC0005<NOD<FAC0000<KEY<CLO
 <WAI0100<CMU0015
 <MSG
-¡Balrog derrotado!<WAI0140<NOD<CLR<KEY<CLO
+¡Balrog derrotado!<WAI0140<NOD<KEY<CLR<CLO
 <ACH0027
 <SOU0045<CNP0150:0001:0000<WAI0004
 <SOU0045<CNP0151:0001:0000<WAI0004
@@ -49,7 +49,7 @@
 <CMU0008<END
 #0500
 #1000
-<2MV0000
+<2MV
 <KEY<FL+0360<FL+0361<FL+0440<FL-0326<MSG
 ¡Uaaaaaa!<NOD<CLR
 ¡Oh, ayudadme!
@@ -107,7 +107,7 @@ Sí, tiene el olfato Y el
 cerebro de un perro.<FAC1015<NOD<CLR<FAC0105
 ¡Misery!<FAC0005<NOD<CLR<FAC0105
 ¡Yo la encontré primero!<FAC0005<NOD<CLR<FAC0108
-¡¡Vosotros dos estáis con
+¡¡Ustedes dos están con
 el Doctor!!<FAC0008<NOD<CLR<FAC1015
 .....<NOD<CLR<FAC1116
 Tú debes de ser Sue.

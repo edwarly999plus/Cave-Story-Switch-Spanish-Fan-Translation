@@ -10,7 +10,7 @@
 <MNA<CMU0036<FAI0004<END
 #0095
 <EQ+0256<MS2<TUR
-<SOU0043<GIT1022El =Contador Nikumaru= se ha activado.<NOD<GIT0000<EVE0096
+<SOU0043<GIT1022El =Contador Nikumaru= se ha activado.<NOD<CLR<GIT0000<EVE0096
 #0096
 <MSG
 Un viento negro sopla a través
@@ -41,7 +41,7 @@ La vida máxima aumentó en 5.<NOD<END
 #0500
 <PRI<FL-1531<FL+1532<MS3<FAC0120
 Ooow...<FAC0020<NOD<CLR<FAC0000
-<CNP0500:0259:0000<GIT1030Usaste la =Cuerda de Remolque= en Curly.<NOD
+<CNP0500:0259:0000<GIT1030Usaste la =Cuerda de Remolque= en Curly.<NOD<CLR
 <ACH0076
 <END
 #0900
