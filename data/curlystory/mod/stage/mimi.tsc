@@ -95,8 +95,7 @@ entren en la aldea.<FAC0009<NOD<END
 <PRI<FLJ0322:0201<FL+0322<SOU0022<CNP0200:0021:0000
 <MSG
 Abriste el cofre del tesoro.<NOD<GIT1002<IT+0002<EQ+0002<CLR
-<CMU0010Obtuviste el =Sistema
-de Mapas=.<WAI0160<NOD<CLR<RMU<EVE0201
+<CMU0010Obtuviste el =Sistema de Mapas=.<WAI0160<NOD<CLR<RMU<EVE0201
 #0201
 <PRI<MSG
 Hay algo escrito...<NOD<CLR
