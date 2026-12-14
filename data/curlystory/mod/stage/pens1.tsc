@@ -66,7 +66,7 @@ completa.<NOD<END
 ¿Comando?<NOD<END
 #0204
 <KEY<MSG
-Conectado a la Zona de Arena.<NOD<END
+Conectado a la Zona Arenosa.<NOD<END
 #0205
 <KEY<MSG
 Aparece texto en pantalla...<NOD<CLR<TUR
@@ -239,11 +239,10 @@ Ella.<FAC1018<NOD<CLR<FAC0119
 ¿Yo?<FAC0019<NOD<CLR
 <CMU0002<FAC1110...¿Qué es ella?<FAC1010<NOD<CLR<FAC1118
 Hm, bueno...<FAC1018<NOD<CLR<FAC1118
-Es un robot de
-reconocimiento armado que
-fue enviado a esta isla
-hace diez años.<FAC1018<NOD<CLR<FAC1110
-¿¡UN ROBOT!?<FAC1010<NOD<CLR<FAC1118
+Es una chica robot de
+guerra que fue enviada 
+a esta isla hace diez años.<FAC1018<NOD<CLR<FAC1110
+¿¡UNA CHICA ROBOT!?<FAC1010<NOD<CLR<FAC1118
 Había oído que todos fueron
 destruidos tras la guerra...<FAC0018<ANP0621:0000:0000<NOD<FAC0118
 Sin embargo, no conozco los
@@ -281,7 +280,7 @@ ahora.<FAC1010<NOD<CLR<FAC1110
 Ciertamente estás bien hecha.<FAC1010<NOD<END
 #0634
 <KEY<MSG<FAC0107
-Zona de Arena, huh...<FAC0007<NOD<END
+Zona Arenosa, huh...<FAC0007<NOD<END
 #0635
 <KEY<MSG<FAC1101
 Si no quedan más flores

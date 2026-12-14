@@ -80,7 +80,7 @@ Bueno, al amo no se le
 desobedece, así que...<FAC0005<NOD<FAC0105
 Ese es nuestro destino.<FAC0005<NOD<CLR<FAC0105
 Esta vez he venido a
-romperte de verdad.<FAC0005<NOD<FAC0105
+detonarte de verdad.<FAC0005<NOD<FAC0105
 ¡Mejor prepárate!<FAC0005<NOD<CLO
 <CMU0004<CNP0203:0036:0000<BSL0203<FL+0480<END
 
@@ -148,7 +148,8 @@ dama muy amable!<NOD<CLR
 Por favor, localiza los
 siguientes materiales para
 la bomba:<NOD
-=Carbón=,<NOD =Jugo de Medusa=<NOD y =Goma Base=.<NOD<CLR
+=Carbón=,<NOD =Jugo de Medusa=<NOD y 
+=Goma Base=.<NOD<CLR
 ¡Hagamos la bomba una vez
 reunidos todos los
 materiales!<NOD<END
